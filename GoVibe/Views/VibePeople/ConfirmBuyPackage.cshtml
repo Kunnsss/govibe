@@ -1,0 +1,150 @@
+﻿@model GoVibe.Models.MessageSetting
+@{
+    ViewData["Title"] = "Mua thêm gói tin nhắn";
+    string transferNote = $"GOVIBE {Context.Session.GetString("Nickname")}";
+}
+
+<div class="container mt-5">
+    <div class="row justify-content-center">
+        <div class="col-md-5">
+
+            <div class="card shadow-sm">
+                <div class="card-body p-4">
+
+                    <div style="font-size:48px;text-align:center;margin-bottom:16px">💬</div>
+                    <h3 class="text-center mb-1">Mua thêm gói tin nhắn</h3>
+                    <p class="text-muted text-center mb-4">
+                        Nhận thêm <strong>@Model.PackageAmount tin nhắn</strong>
+                        sau khi admin xác nhận
+                    </p>
+
+                    @* Thông tin gói *@
+                    <div class="card mb-4" style="background:var(--gv-card2) !important">
+                        <div class="card-body">
+                            <div class="d-flex justify-content-between mb-2">
+                                <span class="text-muted">Gói tin nhắn</span>
+                                <strong>+@Model.PackageAmount tin nhắn</strong>
+                            </div>
+                            <div class="d-flex justify-content-between mb-2">
+                                <span class="text-muted">Giá</span>
+                                <strong style="color:var(--gv-purple)">
+                                    @Model.PackagePrice.ToString("N0") VNĐ
+                                </strong>
+                            </div>
+                            <hr style="border-color:var(--gv-border)" />
+                            <div class="d-flex justify-content-between">
+                                <span class="text-muted">Tổng cộng</span>
+                                <strong style="font-size:18px;background:var(--gv-grad);
+                                       -webkit-background-clip:text;
+                                       -webkit-text-fill-color:transparent">
+                                    @Model.PackagePrice.ToString("N0") VNĐ
+                                </strong>
+                            </div>
+                        </div>
+                    </div>
+
+                    @* Thông tin chuyển khoản *@
+                    @if (Model.BankAccount != null)
+                    {
+                        <div class="alert alert-info mb-4">
+                            <p class="fw-bold mb-3">🏦 Thông tin chuyển khoản:</p>
+
+                            <div class="d-flex justify-content-between mb-2">
+                                <span class="text-muted small">Ngân hàng</span>
+                                <strong class="small">@Model.BankName</strong>
+                            </div>
+
+                            <div class="d-flex justify-content-between align-items-center mb-2">
+                                <span class="text-muted small">Số tài khoản</span>
+                                <div class="d-flex align-items-center gap-2">
+                                    <strong class="small" id="bankAccount">@Model.BankAccount</strong>
+                                    <button onclick="copyText('bankAccount', this)"
+                                            class="btn btn-outline-primary btn-sm py-0 px-2"
+                                            style="font-size:11px">
+                                        Copy
+                                    </button>
+                                </div>
+                            </div>
+
+                            <div class="d-flex justify-content-between mb-2">
+                                <span class="text-muted small">Chủ tài khoản</span>
+                                <strong class="small">@Model.BankOwner</strong>
+                            </div>
+
+                            <div class="d-flex justify-content-between mb-2">
+                                <span class="text-muted small">Số tiền</span>
+                                <strong class="small" style="color:var(--gv-purple)">
+                                    @Model.PackagePrice.ToString("N0") VNĐ
+                                </strong>
+                            </div>
+
+                            <div class="d-flex justify-content-between align-items-center">
+                                <span class="text-muted small">Nội dung CK</span>
+                                <div class="d-flex align-items-center gap-2">
+                                    <strong class="small" id="transferNote">@transferNote</strong>
+                                    <button onclick="copyText('transferNote', this)"
+                                            class="btn btn-outline-primary btn-sm py-0 px-2"
+                                            style="font-size:11px">
+                                        Copy
+                                    </button>
+                                </div>
+                            </div>
+
+                            @if (!string.IsNullOrEmpty(Model.QrCodeImage))
+                            {
+                                <hr style="border-color:rgba(59,130,246,0.3);margin:12px 0" />
+                                <p class="small fw-bold mb-2 text-center">📱 Quét mã QR để chuyển khoản:</p>
+                                <div class="text-center">
+                                    <img src="@Model.QrCodeImage" alt="QR Code"
+                                         style="width:180px;height:180px;object-fit:contain;
+                                border-radius:12px;background:#fff;padding:8px;
+                                border:1px solid rgba(59,130,246,0.3)" />
+                                </div>
+                            }
+
+
+                        </div>
+                    }
+                    else
+                    {
+                        <div class="alert alert-warning mb-4">
+                            ⚠️ Admin chưa cài đặt thông tin thanh toán.
+                            Vui lòng liên hệ admin để được hỗ trợ.
+                        </div>
+                    }
+
+                    @* Lưu ý *@
+                    <div class="alert alert-warning small mb-4">
+                        ⚠️ Sau khi chuyển khoản, bấm <strong>Xác nhận đã thanh toán</strong>.
+                        Admin sẽ kiểm tra và duyệt trong vòng <strong>24 giờ</strong>.
+                    </div>
+
+                    <form asp-action="BuyPackage" method="post">
+                        <button type="submit" class="btn btn-primary w-100 mb-2">
+                            ✅ Xác nhận đã thanh toán
+                        </button>
+                    </form>
+                    <a asp-action="Discover" class="btn btn-outline-secondary w-100">Hủy</a>
+
+                </div>
+            </div>
+
+        </div>
+    </div>
+</div>
+
+@section Scripts {
+    <script>
+        function copyText(id, btn) {
+            const text = document.getElementById(id).innerText;
+            navigator.clipboard.writeText(text).then(() => {
+                btn.textContent = '✓';
+                btn.classList.replace('btn-outline-primary', 'btn-success');
+                setTimeout(() => {
+                    btn.textContent = 'Copy';
+                    btn.classList.replace('btn-success', 'btn-outline-primary');
+                }, 2000);
+            });
+        }
+    </script>
+}

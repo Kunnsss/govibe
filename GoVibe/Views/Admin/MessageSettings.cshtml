@@ -1,0 +1,218 @@
+﻿@model GoVibe.Models.MessageSetting
+@{
+    ViewData["Title"] = "Cài đặt tin nhắn";
+}
+
+<div class="container-fluid mt-4">
+
+    <h2 class="mb-4">💬 Cài đặt tin nhắn</h2>
+
+    @if (TempData["Success"] != null)
+    {
+        <div class="alert alert-success">@TempData["Success"]</div>
+    }
+
+    @* Cài đặt giới hạn *@
+    <div class="card shadow-sm mb-4">
+        <div class="card-header">⚙️ Giới hạn tin nhắn</div>
+        <div class="card-body">
+            <form asp-action="UpdateMessageSettings" method="post">
+                <div class="row g-3 align-items-end">
+                    <div class="col-md-4">
+                        <label class="form-label">Số tin nhắn miễn phí</label>
+                        <input type="number" name="freeLimit"
+                               class="form-control" value="@Model.FreeLimit" min="1" />
+                    </div>
+                    <div class="col-md-4">
+                        <label class="form-label">Kiểu reset</label>
+                        <select name="resetType" class="form-select">
+                            <option value="Daily" selected="@(Model.ResetType == "Daily")">
+                                Hàng ngày
+                            </option>
+                            <option value="Weekly" selected="@(Model.ResetType == "Weekly")">
+                                Hàng tuần
+                            </option>
+                            <option value="None" selected="@(Model.ResetType == "None")">
+                                Không reset
+                            </option>
+                        </select>
+                    </div>
+                    <div class="col-md-4">
+                        <button type="submit" class="btn btn-primary w-100">
+                            Lưu cài đặt
+                        </button>
+                    </div>
+                </div>
+            </form>
+        </div>
+    </div>
+    @* Thêm sau card "Giới hạn tin nhắn" *@
+    <div class="card shadow-sm mb-4">
+        <div class="card-header">🏦 Thông tin thanh toán</div>
+        <div class="card-body">
+
+            @* enctype bắt buộc để upload file *@
+            <form asp-action="UpdateMessageSettings" method="post"
+                  enctype="multipart/form-data">
+
+                <input type="hidden" name="freeLimit" value="@Model.FreeLimit" />
+                <input type="hidden" name="resetType" value="@Model.ResetType" />
+
+                <div class="row g-3">
+                    <div class="col-md-6">
+                        <label class="form-label">Ngân hàng</label>
+                        <input type="text" name="bankName" class="form-control"
+                               value="@Model.BankName" placeholder="Vietcombank" />
+                    </div>
+
+                    <div class="col-md-6">
+                        <label class="form-label">Số tài khoản</label>
+                        <input type="text" name="bankAccount" class="form-control"
+                               value="@Model.BankAccount" placeholder="1234567890" />
+                    </div>
+
+                    <div class="col-md-6">
+                        <label class="form-label">Chủ tài khoản</label>
+                        <input type="text" name="bankOwner" class="form-control"
+                               value="@Model.BankOwner" placeholder="NGUYEN VAN A" />
+                    </div>
+
+                    <div class="col-md-3">
+                        <label class="form-label">Giá gói (VNĐ)</label>
+                        <input type="number" name="packagePrice" class="form-control"
+                               value="@Model.PackagePrice" min="1000" step="1000" />
+                    </div>
+
+                    <div class="col-md-3">
+                        <label class="form-label">Số tin / gói</label>
+                        <input type="number" name="packageAmount" class="form-control"
+                               value="@Model.PackageAmount" min="10" />
+                    </div>
+
+                    @* Upload QR *@
+                    <div class="col-12">
+                        <label class="form-label">Ảnh mã QR chuyển khoản</label>
+
+                        @* Preview ảnh hiện tại *@
+                        @if (!string.IsNullOrEmpty(Model.QrCodeImage))
+                        {
+                            <div class="mb-2">
+                                <img src="@Model.QrCodeImage" alt="QR Code"
+                                     style="width:160px;height:160px;object-fit:contain;
+                                            border-radius:12px;border:1px solid var(--gv-border);
+                                            padding:8px;background:#fff" />
+                                <p class="text-muted small mt-1">
+                                    ✅ Đang dùng ảnh này · Upload mới để thay thế
+                                </p>
+                            </div>
+                        }
+                        else
+                        {
+                            <div class="mb-2 p-3 text-center text-muted"
+                                 style="border:2px dashed var(--gv-border);
+                                        border-radius:12px;font-size:13px">
+                                📷 Chưa có ảnh QR
+                            </div>
+                        }
+
+                        <input type="file" name="qrCodeFile" class="form-control"
+                               accept="image/jpeg,image/png,image/webp"
+                               onchange="previewQR(this)" />
+                        <div class="form-text">JPG, PNG, WEBP · Tối đa 2MB</div>
+
+                        @* Preview ảnh mới trước khi lưu *@
+                        <img id="qrPreview" src="#" alt="Preview"
+                             style="display:none;width:160px;height:160px;
+                                object-fit:contain;border-radius:12px;
+                                border:1px solid var(--gv-border);
+                                padding:8px;background:#fff;margin-top:8px" />
+                    </div>
+
+                    <div class="col-12">
+                        <button type="submit" class="btn btn-primary">
+                            Lưu thông tin thanh toán
+                        </button>
+                    </div>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    @section Scripts {
+        <script>
+            function previewQR(input) {
+                const preview = document.getElementById('qrPreview');
+                if (input.files && input.files[0]) {
+                    const reader = new FileReader();
+                    reader.onload = e => {
+                        preview.src = e.target.result;
+                        preview.style.display = 'block';
+                    };
+                    reader.readAsDataURL(input.files[0]);
+                }
+            }
+        </script>
+    }
+
+    @* Danh sách gói *@
+    <div class="card shadow-sm">
+        <div class="card-header">🛒 Yêu cầu mua gói</div>
+        <div class="table-responsive">
+            <table class="table table-hover mb-0">
+                <thead>
+                    <tr>
+                        <th>User</th>
+                        <th>Gói</th>
+                        <th>Ngày yêu cầu</th>
+                        <th>Trạng thái</th>
+                        <th>Thao tác</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    @foreach (var pkg in ViewBag.Packages)
+                    {
+                        <tr>
+                            <td><strong>@pkg.User?.Nickname</strong></td>
+                            <td>+@pkg.ExtraLimit tin nhắn</td>
+                            <td>@pkg.RequestedAt.ToString("dd/MM/yyyy HH:mm")</td>
+                            <td>
+                                <span class="badge @(pkg.Status == "Pending"  ? "bg-warning" :
+                                                                                            pkg.Status == "Approved" ? "bg-success" : "bg-danger")">
+                                @pkg.Status
+                            </span>
+                        </td>
+                        <td>
+                            @if (pkg.Status == "Pending")
+                                {
+                                    <div class="d-flex gap-2">
+                                        <form asp-action="ApprovePackage" method="post">
+                                            <input type="hidden" name="id" value="@pkg.Id" />
+                                            <button type="submit"
+                                                    class="btn btn-success btn-sm">
+                                                ✔ Duyệt
+                                            </button>
+                                        </form>
+                                        <form asp-action="RejectPackage" method="post">
+                                            <input type="hidden" name="id" value="@pkg.Id" />
+                                            <button type="submit"
+                                                    class="btn btn-danger btn-sm">
+                                                ✘ Từ chối
+                                            </button>
+                                        </form>
+                                    </div>
+                                }
+                                else
+                                {
+                                    <span class="text-muted small">Đã xử lý</span>
+                                }
+                            </td>
+                        </tr>
+                    }
+                </tbody>
+            </table>
+        </div>
+    </div>
+
+
+
+</div>

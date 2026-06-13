@@ -1,0 +1,48 @@
+﻿@{
+    ViewData["Title"] = "Vibe People";
+}
+
+<div class="container mt-5">
+    <div class="row justify-content-center">
+        <div class="col-md-6">
+            <div class="card shadow-sm text-center p-4">
+
+                <div style="font-size:48px;margin-bottom:16px">🌟</div>
+                <h3 class="mb-2">Tìm người cùng vibe</h3>
+                <p class="text-muted mb-4">
+                    Bạn có muốn chia sẻ sở thích cá nhân và tìm kiếm
+                    những người có chung vibe không?
+                </p>
+
+                <div class="alert alert-info text-start mb-4">
+                    <strong>Khi đồng ý, hệ thống sẽ:</strong>
+                    <ul class="mb-0 mt-2">
+                        <li>Hiển thị Nickname và sở thích của bạn cho người khác</li>
+                        <li>Gợi ý những người có chung vibe với bạn</li>
+                        <li>Cho phép nhắn tin với nhau (có giới hạn)</li>
+                    </ul>
+                </div>
+
+                <div class="alert alert-warning text-start mb-4">
+                    <strong>Không hiển thị:</strong> số điện thoại, email, địa chỉ
+                </div>
+
+                <div class="d-flex gap-3 justify-content-center">
+                    <form asp-action="SetConsent" method="post">
+                        <input type="hidden" name="agree" value="true" />
+                        <button type="submit" class="btn btn-primary px-4">
+                            ✅ Đồng ý tham gia
+                        </button>
+                    </form>
+                    <form asp-action="SetConsent" method="post">
+                        <input type="hidden" name="agree" value="false" />
+                        <button type="submit" class="btn btn-outline-secondary px-4">
+                            Không, cảm ơn
+                        </button>
+                    </form>
+                </div>
+
+            </div>
+        </div>
+    </div>
+</div>

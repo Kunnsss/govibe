@@ -1,0 +1,58 @@
+﻿@model List<GoVibe.Models.User>
+@{
+    ViewData["Title"] = "Quản lý người dùng";
+}
+
+<div class="container-fluid mt-4">
+
+    <h2 class="mb-4">Quản lý người dùng</h2>
+
+    @if (TempData["Success"] != null)
+    {
+        <div class="alert alert-success">@TempData["Success"]</div>
+    }
+
+    <div class="table-responsive">
+        <table class="table table-hover align-middle">
+            <thead class="table-light">
+                <tr>
+                    <th>Nickname</th>
+                    <th>Email</th>
+                    <th>Thành phố</th>
+                    <th>Ngày tạo</th>
+                    <th>Trạng thái</th>
+                    <th>Thao tác</th>
+                </tr>
+            </thead>
+            <tbody>
+                @foreach (var user in Model)
+                {
+                    <tr>
+                        <td>
+                            <strong>@user.Nickname</strong>
+                            <span class="text-muted small d-block">@user.FullName</span>
+                        </td>
+                        <td>@user.Email</td>
+                        <td>@user.City</td>
+                        <td>@user.CreatedAt.ToString("dd/MM/yyyy")</td>
+                        <td>
+                            <span class="badge @(user.Status == "Active" ? "bg-success" : "bg-danger")">
+                                @user.Status
+                            </span>
+                        </td>
+                        <td>
+                            <form asp-action="ToggleLockUser" method="post">
+                                <input type="hidden" name="id" value="@user.Id" />
+                                <button type="submit"
+                                        class="btn btn-sm @(user.Status == "Active" ? "btn-outline-danger" : "btn-outline-success")">
+                                    @(user.Status == "Active" ? "🔒 Khóa" : "🔓 Mở khóa")
+                                </button>
+                            </form>
+                        </td>
+                    </tr>
+                }
+            </tbody>
+        </table>
+    </div>
+
+</div>

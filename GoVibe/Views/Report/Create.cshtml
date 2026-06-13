@@ -1,0 +1,91 @@
+﻿@model GoVibe.ViewModels.ReportViewModel
+@{
+    ViewData["Title"] = "Báo cáo người dùng";
+}
+
+<div class="container mt-4">
+    <div class="row justify-content-center">
+        <div class="col-md-7">
+
+            <div class="card shadow-sm">
+                <div class="card-body p-4">
+
+                    <h3 class="mb-1">🚨 Báo cáo người dùng</h3>
+                    <p class="text-muted mb-4">
+                        Báo cáo: <strong>@Model.ReportedNickname</strong>
+                        @if (Model.TripTitle != null)
+                        {
+                            <span> · Chuyến: <em>@Model.TripTitle</em></span>
+                        }
+                    </p>
+
+                    <form asp-action="Create" method="post" enctype="multipart/form-data">
+                        <div asp-validation-summary="ModelOnly" class="alert alert-danger"></div>
+
+                        <input type="hidden" name="ReportedUserId" value="@Model.ReportedUserId" />
+                        <input type="hidden" name="ReportedNickname" value="@Model.ReportedNickname" />
+                        <input type="hidden" name="TripId" value="@Model.TripId" />
+                        <input type="hidden" name="TripTitle" value="@Model.TripTitle" />
+
+                        @* Lý do *@
+                        <div class="mb-3">
+                            <label class="form-label fw-semibold">Lý do báo cáo *</label>
+                            <div class="d-flex flex-column gap-2">
+                                @foreach (var reason in GoVibe.ViewModels.ReportViewModel.AllReasons)
+                                {
+                                    <div class="form-check">
+                                        <input class="form-check-input" type="radio"
+                                               name="Reason" value="@reason"
+                                               id="reason_@reason"
+                                               required />
+                                        <label class="form-check-label" for="reason_@reason">
+                                            @GoVibe.ViewModels.ReportViewModel.ReasonLabels[reason]
+                                        </label>
+                                    </div>
+                                }
+                            </div>
+                            <span asp-validation-for="Reason" class="text-danger small"></span>
+                        </div>
+
+                        @* Mô tả *@
+                        <div class="mb-3">
+                            <label asp-for="Description" class="form-label fw-semibold"></label>
+                            <textarea asp-for="Description" class="form-control" rows="4"
+                                      placeholder="Mô tả chi tiết sự việc..."></textarea>
+                            <span asp-validation-for="Description" class="text-danger small"></span>
+                        </div>
+
+                        @* Ảnh bằng chứng *@
+                        <div class="mb-4">
+                            <label asp-for="EvidenceImageFile" class="form-label fw-semibold"></label>
+                            <input asp-for="EvidenceImageFile" type="file"
+                                   class="form-control"
+                                   accept="image/jpeg,image/png,image/webp" />
+                            <div class="form-text">Tuỳ chọn · JPG, PNG, WEBP · Tối đa 5MB</div>
+                            <span asp-validation-for="EvidenceImageFile" class="text-danger small"></span>
+                        </div>
+
+                        @* Lưu ý an toàn *@
+                        <div class="alert alert-warning small">
+                            🛡 Báo cáo sẽ được admin xem xét trong thời gian sớm nhất.
+                            Thông tin báo cáo được bảo mật, người bị báo cáo sẽ không biết danh tính của bạn.
+                        </div>
+
+                        <div class="d-flex gap-2">
+                            <button type="submit" class="btn btn-danger px-4">Gửi báo cáo</button>
+                            <a onclick="history.back()" class="btn btn-outline-secondary">Hủy</a>
+                        </div>
+                    </form>
+
+                </div>
+            </div>
+
+        </div>
+    </div>
+</div>
+
+@section Scripts {
+    @{
+        await Html.RenderPartialAsync("_ValidationScriptsPartial");
+    }
+}

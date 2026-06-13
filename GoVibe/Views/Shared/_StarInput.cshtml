@@ -1,0 +1,10 @@
+﻿@model (string Name, int Default)
+
+<select name="@Model.Name" class="form-select form-select-sm">
+    @for (int i = 5; i >= 1; i--)
+    {
+        <option value="@i" selected="@(i == Model.Default)">
+            @string.Concat(Enumerable.Repeat("⭐", i))
+        </option>
+    }
+</select>

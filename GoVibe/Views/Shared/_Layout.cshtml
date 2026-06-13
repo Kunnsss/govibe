@@ -1,0 +1,180 @@
+﻿<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>@ViewData["Title"] — GoVibe ✦</title>
+
+    <link rel="stylesheet" href="~/lib/bootstrap/dist/css/bootstrap.min.css" />
+    <link rel="stylesheet" href="~/css/govibe.css" asp-append-version="true" />
+</head>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/microsoft-signalr/7.0.0/signalr.min.js"></script>
+<body>
+
+    <nav class="navbar navbar-expand-lg navbar-light sticky-top">
+        <div class="container-fluid">
+
+            <a class="navbar-brand" asp-controller="Home" asp-action="Index">
+                GoVibe ✦
+            </a>
+
+            <button class="navbar-toggler" type="button"
+                    data-bs-toggle="collapse" data-bs-target="#navMenu"
+                    style="border-color:var(--gv-border);color:var(--gv-muted)">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="navMenu">
+                <ul class="navbar-nav me-auto ms-3 gap-1">
+                    @if (Context.Session.GetString("Role") == "Admin")
+                    {
+                        @* ── Menu Admin ── *@
+                        <li class="nav-item">
+                            <a class="nav-link" asp-controller="Admin" asp-action="Index">
+                                📊 Dashboard
+                            </a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" asp-controller="Admin" asp-action="Trips">
+                                🗺 Trips
+                            </a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" asp-controller="Admin" asp-action="Requests">
+                                📋 Requests
+                            </a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" asp-controller="Admin" asp-action="Users">
+                                👥 Users
+                            </a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" asp-controller="Admin" asp-action="Reports">
+                                🚨 Reports
+                            </a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" asp-controller="Admin" asp-action="MessageSettings">
+                                💬 Tin nhắn
+                            </a>
+                        </li>
+                    }
+                    else if (Context.Session.GetString("Role") == "User")
+                    {
+                        @* ── Menu User ── *@
+                        <li class="nav-item">
+                            <a class="nav-link" asp-controller="Home" asp-action="Index">
+                                Trang chủ
+                            </a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" asp-controller="Trips" asp-action="Index">
+                                Khám phá
+                            </a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" asp-controller="Trips" asp-action="MyTrips">
+                                🎫 Chuyến của tôi
+                            </a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" asp-controller="VibePeople" asp-action="Index">
+                                🌟 Vibe People
+                            </a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" asp-controller="Message" asp-action="Inbox">
+                                💬 Tin nhắn
+                            </a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" asp-controller="VibeProfile" asp-action="EditProfile">
+                                Vibe Profile
+                            </a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" asp-controller="Report" asp-action="MyReports">
+                                Báo cáo
+                            </a>
+                        </li>
+                    }
+                    else
+                    {
+                        @* ── Menu Guest ── *@
+                        <li class="nav-item">
+                            <a class="nav-link" asp-controller="Home" asp-action="Index">
+                                Trang chủ
+                            </a>
+                        </li>
+                    }
+                </ul>
+
+                <ul class="navbar-nav ms-auto gap-2 align-items-center">
+                    @if (Context.Session.GetString("Role") != null)
+                    {
+                        <li class="nav-item">
+                            <span class="nav-link" style="color:var(--gv-purple2);font-weight:700">
+                                ✦ @Context.Session.GetString("Nickname")
+                            </span>
+                        </li>
+                        <li class="nav-item">
+                            <a class="btn btn-outline-secondary btn-sm"
+                               asp-controller="Account" asp-action="Logout">
+                                Đăng xuất
+                            </a>
+                        </li>
+                    }
+                    else
+                    {
+                        <li class="nav-item">
+                            <a class="nav-link" asp-controller="Account" asp-action="Login">
+                                Đăng nhập
+                            </a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="btn btn-primary btn-sm px-4"
+                               asp-controller="Account" asp-action="Register">
+                                Đăng ký
+                            </a>
+                        </li>
+                    }
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <main class="py-3">
+        @if (TempData["Success"] != null)
+        {
+            <div class="container">
+                <div class="alert alert-success alert-dismissible fade show" role="alert">
+                    @TempData["Success"]
+                    <button type="button" class="btn-close" data-bs-dismiss="alert"></button>
+                </div>
+            </div>
+        }
+        @if (TempData["Error"] != null)
+        {
+            <div class="container">
+                <div class="alert alert-danger alert-dismissible fade show" role="alert">
+                    @TempData["Error"]
+                    <button type="button" class="btn-close" data-bs-dismiss="alert"></button>
+                </div>
+            </div>
+        }
+
+        @RenderBody()
+    </main>
+
+    <footer style="border-top:1px solid var(--gv-border);padding:20px 24px;text-align:center;margin-top:48px">
+        <p style="color:var(--gv-muted);font-size:13px;margin:0">
+            © 2025 <span style="background:var(--gv-grad);-webkit-background-clip:text;-webkit-text-fill-color:transparent;font-weight:700">GoVibe ✦</span>
+            — Tìm người cùng vibe
+        </p>
+    </footer>
+
+    <script src="~/lib/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
+    @await RenderSectionAsync("Scripts", required: false)
+</body>
+</html>

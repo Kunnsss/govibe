@@ -1,0 +1,201 @@
+﻿@model GoVibe.ViewModels.FeedbackViewModel
+@{
+    ViewData["Title"] = "Đánh giá chuyến đi";
+}
+
+<div class="container mt-4">
+    <div class="row justify-content-center">
+        <div class="col-md-8">
+
+            <h2 class="mb-1">Đánh giá chuyến đi</h2>
+            <p class="text-muted mb-4">@Model.TripTitle</p>
+
+            @if (TempData["Success"] != null)
+            {
+                <div class="alert alert-success">@TempData["Success"]</div>
+            }
+            @if (TempData["Error"] != null)
+            {
+                <div class="alert alert-danger">@TempData["Error"]</div>
+            }
+
+            @* ── ĐÁNH GIÁ CHUYẾN ĐI ── *@
+            <div class="card shadow-sm mb-4">
+                <div class="card-header fw-semibold">⭐ Đánh giá chuyến đi</div>
+                <div class="card-body">
+
+                    @if (Model.AlreadyRatedTrip)
+                    {
+                        <div class="alert alert-info mb-0">Bạn đã đánh giá chuyến đi này rồi.</div>
+                    }
+                    else
+                    {
+                        <form asp-action="RateTrip" method="post">
+                            <input type="hidden" name="TripId" value="@Model.TripId" />
+
+                            <div class="row g-3 mb-3">
+                                <div class="col-6 col-md-3">
+                                    <label class="form-label small">😄 Mức độ vui</label>
+                                    @await Html.PartialAsync("_StarInput", ("FunScore", 5))
+                                </div>
+                                <div class="col-6 col-md-3">
+                                    <label class="form-label small">🛡 An toàn</label>
+                                    @await Html.PartialAsync("_StarInput", ("SafetyScore", 5))
+                                </div>
+                                <div class="col-6 col-md-3">
+                                    <label class="form-label small">🎯 Đúng vibe</label>
+                                    @await Html.PartialAsync("_StarInput", ("VibeScore", 5))
+                                </div>
+                                <div class="col-6 col-md-3">
+                                    <label class="form-label small">📋 Tổ chức</label>
+                                    @await Html.PartialAsync("_StarInput", ("OrganizationScore", 5))
+                                </div>
+                            </div>
+
+                            <div class="mb-3">
+                                <div class="form-check">
+                                    <input class="form-check-input" type="checkbox"
+                                           name="WouldJoinAgain" value="true" id="wouldJoin" checked />
+                                    <label class="form-check-label" for="wouldJoin">
+                                        Muốn tham gia chuyến khác 👍
+                                    </label>
+                                </div>
+                            </div>
+
+                            <div class="mb-3">
+                                <label class="form-label small">Nhận xét (tuỳ chọn)</label>
+                                <textarea name="Comment" class="form-control" rows="2"
+                                      placeholder="Chia sẻ cảm nhận của bạn..."></textarea>
+                            </div>
+
+                            <button type="submit" class="btn btn-primary">Gửi đánh giá</button>
+                        </form>
+                    }
+                </div>
+            </div>
+
+            @* ── ĐÁNH GIÁ THÀNH VIÊN ── *@
+            @*
+            @if (Model.OtherMembers.Any())
+            {
+                <h5 class="mb-3">👥 Đánh giá người đi cùng</h5>
+
+                @foreach (var member in Model.OtherMembers)
+                {
+                    <div class="card shadow-sm mb-3">
+                        <div class="card-header d-flex align-items-center gap-2">
+                            @if (member.User?.Avatar != null)
+                            {
+                                <img src="@member.User.Avatar" class="rounded-circle"
+                                     width="32" height="32" style="object-fit:cover" />
+                            }
+                            else
+                            {
+                                <div class="rounded-circle bg-primary text-white d-flex align-items-center
+                                                justify-content-center fw-bold"
+                                     style="width:32px;height:32px;font-size:14px">
+                                    @member.User?.Nickname?.Substring(0, 1).ToUpper()
+                                </div>
+                            }
+                            <span class="fw-semibold">@member.User?.Nickname</span>
+                        </div>
+                        <div class="card-body">
+                            <form asp-action="RateMember" method="post">
+                                <input type="hidden" name="TripId" value="@Model.TripId" />
+                                <input type="hidden" name="ToUserId" value="@member.UserId" />
+                                <input type="hidden" name="ToNickname" value="@member.User?.Nickname" />
+
+                                <div class="row g-2 mb-3">
+                                    <div class="col-6 col-md-4">
+                                        <label class="form-label small">⏰ Đúng giờ</label>
+                                        <select name="Punctuality" class="form-select form-select-sm">
+                                            @for (int i = 5; i >= 1; i--)
+                                            {
+                                                <option value="@i" selected="@(i == 5)">
+                                                    @string.Concat(Enumerable.Repeat("⭐", i))
+                                                </option>
+                                            }
+                                        </select>
+                                    </div>
+                                    <div class="col-6 col-md-4">
+                                        <label class="form-label small">🤝 Lịch sự</label>
+                                        <select name="Politeness" class="form-select form-select-sm">
+                                            @for (int i = 5; i >= 1; i--)
+                                            {
+                                                <option value="@i" selected="@(i == 5)">
+                                                    @string.Concat(Enumerable.Repeat("⭐", i))
+                                                </option>
+                                            }
+                                        </select>
+                                    </div>
+                                    <div class="col-6 col-md-4">
+                                        <label class="form-label small">😊 Thân thiện</label>
+                                        <select name="Friendliness" class="form-select form-select-sm">
+                                            @for (int i = 5; i >= 1; i--)
+                                            {
+                                                <option value="@i" selected="@(i == 5)">
+                                                    @string.Concat(Enumerable.Repeat("⭐", i))
+                                                </option>
+                                            }
+                                        </select>
+                                    </div>
+                                    <div class="col-6 col-md-4">
+                                        <label class="form-label small">🙏 Tôn trọng</label>
+                                        <select name="Respectfulness" class="form-select form-select-sm">
+                                            @for (int i = 5; i >= 1; i--)
+                                            {
+                                                <option value="@i" selected="@(i == 5)">
+                                                    @string.Concat(Enumerable.Repeat("⭐", i))
+                                                </option>
+                                            }
+                                        </select>
+                                    </div>
+                                    <div class="col-6 col-md-4">
+                                        <label class="form-label small">🎵 Hợp vibe</label>
+                                        <select name="VibeMatch" class="form-select form-select-sm">
+                                            @for (int i = 5; i >= 1; i--)
+                                            {
+                                                <option value="@i" selected="@(i == 5)">
+                                                    @string.Concat(Enumerable.Repeat("⭐", i))
+                                                </option>
+                                            }
+                                        </select>
+                                    </div>
+                                </div>
+
+                                <div class="mb-3">
+                                    <textarea name="Comment" class="form-control form-control-sm" rows="2"
+                                      placeholder="Nhận xét (tuỳ chọn)..."></textarea>
+                                </div>
+
+                                <div class="d-flex justify-content-between align-items-center">
+                                    <div class="form-check">
+                                        <input class="form-check-input" type="checkbox"
+                                               name="DontMatchAgain" value="true"
+                                               id="block_@member.UserId" />
+                                        <label class="form-check-label text-danger small"
+                                               for="block_@member.UserId">
+                                            🚫 Không ghép lại với người này
+                                        </label>
+                                    </div>
+                                    <button type="submit" class="btn btn-outline-primary btn-sm">
+                                        Gửi đánh giá
+                                    </button>
+                                </div>
+                            </form>
+                        </div>
+                    </div>
+                }
+            }
+            else
+            {
+                <div class="alert alert-light">Không có thành viên nào khác để đánh giá.</div>
+            }
+            *@
+
+            <a asp-controller="Trips" asp-action="Details" asp-route-id="@Model.TripId"
+               class="btn btn-outline-secondary mt-2">← Quay lại chuyến đi</a>
+
+        </div>
+    </div>
+</div>

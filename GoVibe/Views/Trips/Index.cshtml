@@ -1,0 +1,145 @@
+﻿@model GoVibe.ViewModels.TripsIndexViewModel
+@{
+    ViewData["Title"] = "Chuyến đi";
+}
+
+<div class="container mt-4">
+
+    @* Thông báo *@
+    @if (TempData["Success"] != null)
+    {
+        <div class="alert alert-success">@TempData["Success"]</div>
+    }
+    @if (TempData["Error"] != null)
+    {
+        <div class="alert alert-danger">@TempData["Error"]</div>
+    }
+
+    <h2 class="mb-4">Khám phá chuyến đi</h2>
+
+    @* Bộ lọc *@
+    <form method="get" class="row g-2 mb-4">
+        <div class="col-md-4">
+            <select name="vibe" class="form-select">
+                <option value="">Tất cả vibe</option>
+                @foreach (var v in ViewBag.AllVibes)
+                {
+                    <option value="@v" selected="@(ViewBag.SelectedVibe == v)">@v</option>
+                }
+            </select>
+        </div>
+        <div class="col-md-3">
+            <input name="city" type="text" class="form-control"
+                   placeholder="Thành phố" value="@ViewBag.SelectedCity" />
+        </div>
+        <div class="col-md-3">
+            <select name="budget" class="form-select">
+                <option value="">Tất cả ngân sách</option>
+                <option value="Under 200k">Dưới 200k</option>
+                <option value="200k-500k">200k – 500k</option>
+                <option value="500k+">Trên 500k</option>
+            </select>
+        </div>
+        <div class="col-md-2">
+            <button type="submit" class="btn btn-primary w-100">Lọc</button>
+        </div>
+    </form>
+
+    @* Gợi ý phù hợp *@
+    @if (Model.Matched.Any())
+    {
+        <h5 class="mb-3" style="color:var(--gv-purple2)">⭐ Phù hợp với bạn</h5>
+        <div class="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-3 mb-5">
+            @foreach (var item in Model.Matched)
+            {
+                <div class="col">
+                    <div class="card h-100" style="border-color:rgba(124,58,237,0.4) !important">
+                        <div class="card-body">
+
+                            <div class="d-flex justify-content-between mb-2">
+                                <span class="badge bg-primary">@item.Trip.Vibe</span>
+                                @* Badge điểm phù hợp *@
+                                @{
+                                    var scoreColor = item.Score >= 80 ? "#34D399" :
+                                    item.Score >= 50 ? "#FBBF24" : "#9B8EC4";
+                                    var scoreLabel = item.Score >= 80 ? "Rất phù hợp" :
+                                    item.Score >= 50 ? "Khá phù hợp" : "Có thể hợp";
+                                }
+                                <span style="font-size:11px;font-weight:700;
+                     color:@scoreColor;
+                     background:rgba(255,255,255,0.07);
+                     padding:3px 10px;border-radius:10px">
+                                    ✦ @item.Score/100 · @scoreLabel
+                                </span>
+                            </div>
+
+                            <h5 class="card-title">@item.Trip.Title</h5>
+
+                            <p class="text-muted small mb-1">
+                                📍 @item.Trip.City &nbsp;|&nbsp;
+                                📅 @item.Trip.TripDate.ToString("dd/MM/yyyy") &nbsp;|&nbsp;
+                                ⏰ @item.Trip.StartTime.ToString("HH:mm")
+                            </p>
+
+                            <p class="text-muted small mb-2">
+                                💰 @(item.Trip.BudgetRange ?? "—") &nbsp;|&nbsp;
+                                👥 @item.Trip.CurrentMembers / @item.Trip.MaxMembers người
+                                @if (item.Trip.MaxMembers <= 2)
+                                {
+                                    <span style="color:#F472B6;font-weight:600"> · 1-1</span>
+                                }
+                                else
+                                {
+                                    <span style="color:#60A5FA;font-weight:600"> · Nhóm</span>
+                                }
+                            </p>
+
+                            @* Lý do phù hợp *@
+                            @if (item.Reasons.Any())
+                            {
+                                <div style="display:flex;flex-wrap:wrap;gap:4px;margin-bottom:8px">
+                                    @foreach (var r in item.Reasons)
+                                    {
+                                        <span style="font-size:10px;font-weight:600;
+                                                                 padding:2px 8px;border-radius:8px;
+                                                                 background:rgba(16,185,129,0.15);
+                                                                 color:#34D399">
+                                            ✓ @r
+                                        </span>
+                                    }
+                                </div>
+                            }
+
+                        </div>
+                        <div class="card-footer bg-transparent border-0">
+                            <a asp-controller="Trips" asp-action="Details"
+                               asp-route-id="@item.Trip.Id"
+                               class="btn btn-outline-primary btn-sm w-100">
+                                Xem chi tiết
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            }
+        </div>
+    }
+
+    @* Tất cả chuyến đi *@
+    <h5 class="mb-3">Tất cả chuyến đi</h5>
+    @if (!Model.Trips.Any())
+    {
+        <p class="text-muted">Chưa có chuyến đi nào. Quay lại sau nhé!</p>
+    }
+    else
+    {
+        <div class="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-3">
+            @foreach (var trip in Model.Trips)
+            {
+                <div class="col">
+                    @await Html.PartialAsync("_TripCard", trip)
+                </div>
+            }
+        </div>
+    }
+
+</div>

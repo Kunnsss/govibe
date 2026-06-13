@@ -1,0 +1,101 @@
+﻿@model GoVibe.ViewModels.VibeProfileViewModel
+@{
+    ViewData["Title"] = "Chỉnh sửa Vibe Profile";
+}
+
+<div class="row justify-content-center mt-4">
+    <div class="col-md-7">
+        <div class="card shadow-sm">
+            <div class="card-body p-4">
+                <h3 class="card-title text-center mb-1">Chỉnh sửa Vibe Profile</h3>
+                <p class="text-center text-muted mb-4">Cho mọi người biết bạn thích gì nhé!</p>
+
+                <form asp-action="EditProfile" method="post">
+
+                    <div class="mb-3">
+                        <label class="form-label fw-semibold">Sở thích</label>
+                        <div class="d-flex flex-wrap gap-2">
+                            @foreach (var item in Model.AllInterests)
+                            {
+                                <div class="form-check form-check-inline">
+                                    <input class="form-check-input" type="checkbox"
+                                           name="SelectedInterests" value="@item"
+                                           id="interest_@item"
+                                           @(Model.SelectedInterests.Contains(item) ? "checked" : "") />
+                                    <label class="form-check-label" for="interest_@item">@item</label>
+                                </div>
+                            }
+                        </div>
+                    </div>
+
+                    <div class="mb-3">
+                        <label class="form-label fw-semibold">Vibe yêu thích</label>
+                        <div class="d-flex flex-wrap gap-2">
+                            @foreach (var vibe in Model.AllVibes)
+                            {
+                                <div class="form-check form-check-inline">
+                                    <input class="form-check-input" type="checkbox"
+                                           name="SelectedVibes" value="@vibe"
+                                           id="vibe_@vibe"
+                                           @(Model.SelectedVibes.Contains(vibe) ? "checked" : "") />
+                                    <label class="form-check-label" for="vibe_@vibe">@vibe</label>
+                                </div>
+                            }
+                        </div>
+                    </div>
+
+                    <div class="mb-3">
+                        <label asp-for="BudgetRange" class="form-label fw-semibold"></label>
+                        <select asp-for="BudgetRange" class="form-select">
+                            <option value="">-- Chọn ngân sách --</option>
+                            <option value="Under 200k">Dưới 200k</option>
+                            <option value="200k-500k">200k – 500k</option>
+                            <option value="500k+">Trên 500k</option>
+                        </select>
+                    </div>
+
+                    <div class="mb-3">
+                        <label asp-for="GroupPreference" class="form-label fw-semibold"></label>
+                        <select asp-for="GroupPreference" class="form-select">
+                            <option value="">-- Chọn kiểu nhóm --</option>
+                            <option value="Group">Đi nhóm</option>
+                            <option value="1-1">Đi 1-1</option>
+                            <option value="Both">Cả hai đều được</option>
+                        </select>
+                    </div>
+
+                    <div class="mb-3">
+                        <label asp-for="PersonalityType" class="form-label fw-semibold"></label>
+                        <select asp-for="PersonalityType" class="form-select">
+                            <option value="">-- Chọn tính cách --</option>
+                            <option value="Introvert">Hướng nội</option>
+                            <option value="Ambivert">Trung tính</option>
+                            <option value="Extrovert">Hướng ngoại</option>
+                        </select>
+                    </div>
+
+                    <div class="mb-3">
+                        <label asp-for="Availability" class="form-label fw-semibold"></label>
+                        <input asp-for="Availability" class="form-control"
+                               placeholder="Ví dụ: Cuối tuần buổi chiều, tối các ngày trong tuần" />
+                    </div>
+
+                    <div class="mb-3">
+                        <label asp-for="SafetyPreference" class="form-label fw-semibold"></label>
+                        <input asp-for="SafetyPreference" class="form-control"
+                               placeholder="Ví dụ: Chỉ gặp ở nơi công cộng, không đi sau 22h" />
+                    </div>
+
+                    <div class="mb-4">
+                        <label asp-for="Bio" class="form-label fw-semibold"></label>
+                        <textarea asp-for="Bio" class="form-control" rows="3"
+                                  placeholder="Giới thiệu ngắn về bản thân..."></textarea>
+                        <span asp-validation-for="Bio" class="text-danger small"></span>
+                    </div>
+
+                    <button type="submit" class="btn btn-primary w-100">Lưu Vibe Profile</button>
+                </form>
+            </div>
+        </div>
+    </div>
+</div>

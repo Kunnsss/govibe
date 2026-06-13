@@ -1,0 +1,196 @@
+﻿@model GoVibe.ViewModels.MyTripsViewModel
+@{
+    ViewData["Title"] = "Chuyến đi của tôi";
+}
+
+<div class="container mt-4">
+
+    <h2 class="mb-4">🎫 Chuyến đi của tôi</h2>
+
+    @if (TempData["Success"] != null)
+    {
+        <div class="alert alert-success">@TempData["Success"]</div>
+    }
+
+    @* ── Sắp diễn ra ── *@
+    <div class="mb-5">
+        <p class="section-label">Sắp diễn ra (@Model.Upcoming.Count)</p>
+        @if (!Model.Upcoming.Any())
+        {
+            <div class="alert alert-light">Chưa có chuyến nào sắp diễn ra.</div>
+        }
+        else
+        {
+            <div class="row g-3">
+                @foreach (var req in Model.Upcoming)
+                {
+                    <div class="col-md-6">
+                        <div class="card h-100">
+                            <div class="card-body">
+                                <div class="d-flex justify-content-between mb-2">
+                                    <span class="badge bg-primary">@req.Trip!.Vibe</span>
+                                    <span class="badge bg-success">Đã duyệt</span>
+                                </div>
+                                <h5 class="card-title">@req.Trip.Title</h5>
+                                <p class="text-muted small mb-1">
+                                    📍 @req.Trip.City &nbsp;|&nbsp;
+                                    📅 @req.Trip.TripDate.ToString("dd/MM/yyyy") &nbsp;|&nbsp;
+                                    ⏰ @req.Trip.StartTime.ToString("HH:mm")
+                                </p>
+                                @if (req.Trip.VibeCode != null)
+                                {
+                                    <p class="mb-2">
+                                        🎯 Vibe Code:
+                                        <span class="badge bg-dark">@req.Trip.VibeCode</span>
+                                    </p>
+                                }
+                                @if (req.Trip.MeetingPoint != null)
+                                {
+                                    <p class="small mb-2">
+                                        📌 <strong>Điểm hẹn:</strong> @req.Trip.MeetingPoint
+                                    </p>
+                                }
+                            </div>
+                            <div class="card-footer bg-transparent border-0">
+                                <a asp-action="Details" asp-route-id="@req.TripId"
+                                   class="btn btn-outline-primary btn-sm w-100">
+                                    Xem chi tiết
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                }
+            </div>
+        }
+    </div>
+
+    @* ── Chờ duyệt ── *@
+    <div class="mb-5">
+        <p class="section-label">Chờ duyệt (@Model.Pending.Count)</p>
+        @if (!Model.Pending.Any())
+        {
+            <div class="alert alert-light">Không có yêu cầu nào đang chờ.</div>
+        }
+        else
+        {
+            <div class="row g-3">
+                @foreach (var req in Model.Pending)
+                {
+                    <div class="col-md-6">
+                        <div class="card h-100">
+                            <div class="card-body">
+                                <div class="d-flex justify-content-between mb-2">
+                                    <span class="badge bg-primary">@req.Trip!.Vibe</span>
+                                    <span class="badge bg-warning text-dark">Pending</span>
+                                </div>
+                                <h5 class="card-title">@req.Trip.Title</h5>
+                                <p class="text-muted small mb-1">
+                                    📍 @req.Trip.City &nbsp;|&nbsp;
+                                    📅 @req.Trip.TripDate.ToString("dd/MM/yyyy")
+                                </p>
+                                <p class="text-muted small">
+                                    Gửi lúc @req.CreatedAt.ToString("dd/MM HH:mm")
+                                </p>
+                            </div>
+                            <div class="card-footer bg-transparent border-0 d-flex gap-2">
+                                <a asp-action="Details" asp-route-id="@req.TripId"
+                                   class="btn btn-outline-primary btn-sm flex-fill">
+                                    Xem chi tiết
+                                </a>
+                                <form asp-action="CancelJoin" method="post" class="flex-fill">
+                                    <input type="hidden" name="requestId" value="@req.Id" />
+                                    <button type="submit"
+                                            class="btn btn-outline-danger btn-sm w-100">
+                                        Hủy yêu cầu
+                                    </button>
+                                </form>
+                            </div>
+                        </div>
+                    </div>
+                }
+            </div>
+        }
+    </div>
+
+    @* ── Đã hoàn thành ── *@
+    <div class="mb-5">
+        <p class="section-label">Đã hoàn thành (@Model.Completed.Count)</p>
+        @if (!Model.Completed.Any())
+        {
+            <div class="alert alert-light">Chưa có chuyến nào hoàn thành.</div>
+        }
+        else
+        {
+            <div class="row g-3">
+                @foreach (var req in Model.Completed)
+                {
+                    <div class="col-md-6">
+                        <div class="card h-100"
+                             style="border-color:rgba(124,58,237,0.3) !important">
+                            <div class="card-body">
+                                <div class="d-flex justify-content-between mb-2">
+                                    <span class="badge bg-primary">@req.Trip!.Vibe</span>
+                                    <span class="badge bg-secondary">Completed ✓</span>
+                                </div>
+                                <h5 class="card-title">@req.Trip.Title</h5>
+                                <p class="text-muted small mb-1">
+                                    📍 @req.Trip.City &nbsp;|&nbsp;
+                                    📅 @req.Trip.TripDate.ToString("dd/MM/yyyy")
+                                </p>
+                                <p class="text-muted small">
+                                    💰 @(req.Trip.BudgetRange ?? "—")
+                                </p>
+                            </div>
+                            <div class="card-footer bg-transparent border-0 d-flex gap-2">
+                                <a asp-action="Details" asp-route-id="@req.TripId"
+                                   class="btn btn-outline-primary btn-sm flex-fill">
+                                    Xem chi tiết
+                                </a>
+                                <a asp-controller="Feedback" asp-action="Rate"
+                                   asp-route-tripId="@req.TripId"
+                                   class="btn btn-warning btn-sm flex-fill">
+                                    ⭐ Đánh giá
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                }
+            </div>
+        }
+    </div>
+
+    @* ── Đã từ chối / hủy ── *@
+    @if (Model.Rejected.Any())
+    {
+        <div class="mb-5">
+            <p class="section-label">Đã từ chối / hủy (@Model.Rejected.Count)</p>
+            <div class="row g-3">
+                @foreach (var req in Model.Rejected)
+                {
+                    <div class="col-md-6">
+                        <div class="card h-100" style="opacity:0.6">
+                            <div class="card-body">
+                                <div class="d-flex justify-content-between mb-2">
+                                    <span class="badge bg-primary">@req.Trip!.Vibe</span>
+                                    <span class="badge bg-danger">@req.Status</span>
+                                </div>
+                                <h5 class="card-title">@req.Trip.Title</h5>
+                                <p class="text-muted small">
+                                    📍 @req.Trip.City &nbsp;|&nbsp;
+                                    📅 @req.Trip.TripDate.ToString("dd/MM/yyyy")
+                                </p>
+                                @if (req.RejectReason != null)
+                                {
+                                    <p class="small text-danger">
+                                        Lý do: @req.RejectReason
+                                    </p>
+                                }
+                            </div>
+                        </div>
+                    </div>
+                }
+            </div>
+        </div>
+    }
+
+</div>

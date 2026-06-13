@@ -1,0 +1,204 @@
+﻿@model List<GoVibe.Models.Trip>
+@{
+    ViewData["Title"] = "Quản lý chuyến đi";
+}
+
+<div class="container-fluid mt-4">
+
+    <div class="d-flex justify-content-between align-items-center mb-4">
+        <h2>Quản lý chuyến đi</h2>
+        <a asp-action="CreateTrip" class="btn btn-primary">+ Tạo chuyến mới</a>
+    </div>
+
+    @if (TempData["Success"] != null)
+    {
+        <div class="alert alert-success">@TempData["Success"]</div>
+    }
+    @if (TempData["Error"] != null)
+    {
+        <div class="alert alert-danger">@TempData["Error"]</div>
+    }
+
+    <div class="table-responsive">
+        <table class="table table-hover align-middle">
+            <thead class="table-light">
+                <tr>
+                    <th>Tên chuyến</th>
+                    <th>Vibe</th>
+                    <th>Thành phố</th>
+                    <th>Ngày</th>
+                    <th>Host</th>
+                    <th>Thành viên</th>
+                    <th>Trạng thái</th>
+                    <th>Thao tác</th>
+                </tr>
+            </thead>
+            <tbody>
+                @foreach (var trip in Model)
+                {
+                    <tr>
+                        <td>
+                            <strong>@trip.Title</strong>
+                            @if (trip.VibeCode != null)
+                            {
+                                <span class="badge bg-dark ms-1">@trip.VibeCode</span>
+                            }
+                            @if (trip.Description != null)
+                            {
+                                <p class="text-muted small mb-0 mt-1"
+                                   style="max-width:200px;white-space:nowrap;
+                                                  overflow:hidden;text-overflow:ellipsis">
+                                    @trip.Description
+                                </p>
+                            }
+                        </td>
+
+                        <td>
+                            <span class="badge bg-primary">@trip.Vibe</span>
+                        </td>
+
+                        <td>@trip.City</td>
+
+                        <td>
+                            <span>@trip.TripDate.ToString("dd/MM/yyyy")</span>
+                            <span class="text-muted small d-block">
+                                @trip.StartTime.ToString("HH:mm")
+                                @if (trip.EndTime.HasValue)
+                                {
+                                    <text>— @trip.EndTime.Value.ToString("HH:mm")</text>
+                                }
+                            </span>
+                        </td>
+
+                        <td>
+                            @if (trip.HostName != null)
+                            {
+                                <div style="display:flex;align-items:center;gap:6px">
+                                    <div style="width:28px;height:28px;border-radius:50%;
+                                                        background:var(--gv-grad);color:#fff;
+                                                        display:flex;align-items:center;
+                                                        justify-content:center;font-weight:700;
+                                                        font-size:12px;flex-shrink:0">
+                                        @trip.HostName.Substring(0, 1).ToUpper()
+                                    </div>
+                                    <span style="font-size:13px">@trip.HostName</span>
+                                </div>
+                            }
+                            else
+                            {
+                                <span class="text-muted">—</span>
+                            }
+                        </td>
+
+                        <td>
+                            <span>@trip.CurrentMembers / @trip.MaxMembers</span>
+                            @if (trip.SlotsLeft == 0)
+                            {
+                                <span class="badge bg-warning text-dark ms-1"
+                                      style="font-size:10px">Full</span>
+                            }
+                            else
+                            {
+                                <span class="text-muted small d-block">
+                                    Còn @trip.SlotsLeft chỗ
+                                </span>
+                            }
+                    </td>
+
+                    <td>
+                        <span class="badge
+                                @(trip.Status == "Open" ? "bg-success" :
+                                                                trip.Status == "Full" ? "bg-warning text-dark" :
+                                                                trip.Status == "Completed" ? "bg-info" :
+                                                                trip.Status == "Cancelled" ? "bg-danger" : "bg-secondary")">
+                            @trip.Status
+                        </span>
+                    </td>
+
+                        <td>
+                            <div class="d-flex gap-1 flex-wrap">
+
+                                <a asp-action="EditTrip" asp-route-id="@trip.Id"
+                                   class="btn btn-outline-primary btn-sm">
+                                    Sửa
+                                </a>
+
+                                <a asp-action="Requests" asp-route-tripId="@trip.Id"
+                                   class="btn btn-outline-warning btn-sm">
+                                    Requests
+                                </a>
+
+                                @* Đổi trạng thái nhanh *@
+                                <form asp-action="UpdateTripStatus" method="post"
+                                      class="d-inline">
+                                    <input type="hidden" name="id" value="@trip.Id" />
+                                    <select name="status"
+                                            class="form-select form-select-sm d-inline w-auto"
+                                            onchange="this.form.submit()">
+                                    @foreach (var s in GoVibe.ViewModels.TripFormViewModel.AllStatuses)
+                                        {
+                                            <option value="@s"
+                                                    selected="@(trip.Status == s)">
+                                                @s
+                                            </option>
+                                        }
+                                    </select>
+                                </form>
+
+                                <form asp-action="DeleteTrip" method="post"
+                                      class="d-inline"
+                                      onsubmit="return confirm('Xóa chuyến này?')">
+                                    <input type="hidden" name="id" value="@trip.Id" />
+                                    <button type="submit"
+                                            class="btn btn-outline-danger btn-sm">
+                                        Xóa
+                                    </button>
+                                </form>
+
+                            </div>
+                        </td>
+                    </tr>
+                }
+
+                @if (!Model.Any())
+                {
+                    <tr>
+                        <td colspan="8" class="text-center text-muted py-4">
+                            Chưa có chuyến đi nào.
+                            <a asp-action="CreateTrip" class="ms-2">Tạo ngay</a>
+                        </td>
+                    </tr>
+                }
+            </tbody>
+        </table>
+    </div>
+
+    @* Thống kê nhanh *@
+    <div class="row g-3 mt-2">
+        <div class="col-6 col-md-3">
+            <div class="stat-card stat-green">
+                <h3>@Model.Count(t => t.Status == "Open")</h3>
+                <p>Đang mở</p>
+            </div>
+        </div>
+        <div class="col-6 col-md-3">
+            <div class="stat-card stat-amber">
+                <h3>@Model.Count(t => t.Status == "Full")</h3>
+                <p>Đã đầy</p>
+            </div>
+        </div>
+        <div class="col-6 col-md-3">
+            <div class="stat-card stat-purple">
+                <h3>@Model.Count(t => t.Status == "Completed")</h3>
+                <p>Hoàn thành</p>
+            </div>
+        </div>
+        <div class="col-6 col-md-3">
+            <div class="stat-card stat-pink">
+                <h3>@Model.Count(t => t.Status == "Cancelled")</h3>
+                <p>Đã hủy</p>
+            </div>
+        </div>
+    </div>
+
+</div>

@@ -1,0 +1,73 @@
+﻿@model List<GoVibe.Models.Report>
+@{
+    ViewData["Title"] = "Xử lý Reports";
+}
+
+<div class="container-fluid mt-4">
+
+    <h2 class="mb-4">Xử lý Reports</h2>
+
+    @if (TempData["Success"] != null)
+    {
+        <div class="alert alert-success">@TempData["Success"]</div>
+    }
+
+    <div class="table-responsive">
+        <table class="table table-hover align-middle">
+            <thead class="table-light">
+                <tr>
+                    <th>Người report</th>
+                    <th>Bị report</th>
+                    <th>Lý do</th>
+                    <th>Chuyến đi</th>
+                    <th>Ngày</th>
+                    <th>Trạng thái</th>
+                    <th>Thao tác</th>
+                </tr>
+            </thead>
+            <tbody>
+                @foreach (var report in Model)
+                {
+                    <tr>
+                        <td>@report.Reporter?.Nickname</td>
+                        <td><strong>@report.ReportedUser?.Nickname</strong></td>
+                        <td>
+                            <span class="badge bg-warning text-dark">@report.Reason</span>
+                            @if (report.Description != null)
+                            {
+                                <p class="small text-muted mb-0 mt-1">@report.Description</p>
+                            }
+                        </td>
+                        <td>@(report.Trip?.Title ?? "—")</td>
+                        <td>@report.CreatedAt.ToString("dd/MM HH:mm")</td>
+                        <td>
+                            <span class="badge @(report.Status == "Pending"   ? "bg-warning text-dark" :
+                                                                                    report.Status == "Reviewing" ? "bg-info" :
+                                                                                    report.Status == "Resolved" ? "bg-success" : "bg-secondary")">
+                            @report.Status
+                        </span>
+                    </td>
+                    <td>
+                        <form asp-action="UpdateReportStatus" method="post">
+                            <input type="hidden" name="id" value="@report.Id" />
+                            <div class="d-flex gap-1 flex-wrap">
+                                <select name="status" class="form-select form-select-sm" style="width:130px">
+                                    <option value="Pending" selected="@(report.Status == "Pending")">Pending</option>
+                                    <option value="Reviewing" selected="@(report.Status == "Reviewing")">Reviewing</option>
+                                    <option value="Resolved" selected="@(report.Status == "Resolved")">Resolved</option>
+                                    <option value="Rejected" selected="@(report.Status == "Rejected")">Rejected</option>
+                                </select>
+                                <input type="text" name="note" class="form-control form-control-sm"
+                                       placeholder="Ghi chú..." style="width:140px"
+                                       value="@report.AdminNote" />
+                                <button type="submit" class="btn btn-primary btn-sm">Lưu</button>
+                            </div>
+                        </form>
+                    </td>
+                </tr>
+                                }
+            </tbody>
+        </table>
+    </div>
+
+</div>

@@ -1,0 +1,120 @@
+﻿@model GoVibe.ViewModels.TripFormViewModel
+@{
+    ViewData["Title"] = "Tạo chuyến đi";
+}
+
+<div class="container mt-4">
+    <div class="row justify-content-center">
+        <div class="col-md-8">
+
+            <div class="card shadow-sm">
+                <div class="card-body p-4">
+                    <h3 class="mb-4">Tạo chuyến đi mới</h3>
+
+                    <form asp-action="CreateTrip" method="post">
+                        <div asp-validation-summary="ModelOnly" class="alert alert-danger"></div>
+
+                        <div class="row g-3">
+
+                            <div class="col-12">
+                                <label asp-for="Title" class="form-label"></label>
+                                <input asp-for="Title" class="form-control" placeholder="Ví dụ: Chill Chiều Hồ Tây" />
+                                <span asp-validation-for="Title" class="text-danger small"></span>
+                            </div>
+
+                            <div class="col-12">
+                                <label asp-for="Description" class="form-label"></label>
+                                <textarea asp-for="Description" class="form-control" rows="3"></textarea>
+                            </div>
+
+                            <div class="col-md-6">
+                                <label asp-for="City" class="form-label"></label>
+                                <input asp-for="City" class="form-control" placeholder="Hà Nội" />
+                                <span asp-validation-for="City" class="text-danger small"></span>
+                            </div>
+
+                            <div class="col-md-6">
+                                <label asp-for="Vibe" class="form-label"></label>
+                                <select asp-for="Vibe" class="form-select">
+                                    <option value="">-- Chọn vibe --</option>
+                                    @foreach (var v in GoVibe.ViewModels.TripFormViewModel.AllVibes)
+                                    {
+                                        <option value="@v">@v</option>
+                                    }
+                                </select>
+                                <span asp-validation-for="Vibe" class="text-danger small"></span>
+                            </div>
+
+                            <div class="col-md-4">
+                                <label asp-for="TripDate" class="form-label"></label>
+                                <input asp-for="TripDate" type="date" class="form-control" />
+                                <span asp-validation-for="TripDate" class="text-danger small"></span>
+                            </div>
+
+                            <div class="col-md-4">
+                                <label asp-for="StartTime" class="form-label"></label>
+                                <input asp-for="StartTime" type="time" class="form-control" />
+                                <span asp-validation-for="StartTime" class="text-danger small"></span>
+                            </div>
+
+                            <div class="col-md-4">
+                                <label asp-for="EndTime" class="form-label"></label>
+                                <input asp-for="EndTime" type="time" class="form-control" />
+                            </div>
+
+                            <div class="col-md-8">
+                                <label asp-for="MeetingPoint" class="form-label"></label>
+                                <input asp-for="MeetingPoint" class="form-control"
+                                       placeholder="Ví dụ: Highlands Coffee, 99 Xuân Diệu" />
+                            </div>
+
+                            <div class="col-md-4">
+                                <label asp-for="BudgetRange" class="form-label"></label>
+                                <select asp-for="BudgetRange" class="form-select">
+                                    <option value="">-- Chọn --</option>
+                                    <option value="Under 200k">Dưới 200k</option>
+                                    <option value="200k-500k">200k – 500k</option>
+                                    <option value="500k+">Trên 500k</option>
+                                </select>
+                            </div>
+
+                            <div class="col-md-4">
+                                <label asp-for="MaxMembers" class="form-label"></label>
+                                <input asp-for="MaxMembers" type="number" class="form-control" min="2" max="50" />
+                                <span asp-validation-for="MaxMembers" class="text-danger small"></span>
+                            </div>
+
+                            <div class="col-md-4">
+                                <label asp-for="VibeCode" class="form-label"></label>
+                                <input asp-for="VibeCode" class="form-control" placeholder="Tự động tạo nếu bỏ trống" />
+                            </div>
+
+                            <div class="col-md-4">
+                                <label asp-for="HostName" class="form-label"></label>
+                                <input asp-for="HostName" class="form-control" placeholder="GoVibe Host" />
+                            </div>
+
+                            <div class="col-12">
+                                <label asp-for="SafetyRules" class="form-label"></label>
+                                <textarea asp-for="SafetyRules" class="form-control" rows="3"></textarea>
+                            </div>
+
+                        </div>
+
+                        <div class="d-flex gap-2 mt-4">
+                            <button type="submit" class="btn btn-primary px-4">Tạo chuyến</button>
+                            <a asp-action="Trips" class="btn btn-outline-secondary">Hủy</a>
+                        </div>
+                    </form>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</div>
+
+@section Scripts {
+    @{
+        await Html.RenderPartialAsync("_ValidationScriptsPartial");
+    }
+}

@@ -1,0 +1,38 @@
+﻿@model GoVibe.Models.Trip
+
+<div class="card h-100 shadow-sm">
+    <div class="card-body">
+        <div class="d-flex justify-content-between align-items-start mb-2">
+            <span class="badge bg-primary">@Model.Vibe</span>
+            <span class="badge @(Model.Status == "Open" ? "bg-success" :
+                                                    Model.Status == "Full" ? "bg-warning text-dark" : "bg-secondary")">
+                @Model.Status
+            </span>
+        </div>
+        <h5 class="card-title">@Model.Title</h5>
+        <p class="text-muted small mb-1">
+            📍 @Model.City &nbsp;|&nbsp;
+            📅 @Model.TripDate.ToString("dd/MM/yyyy") &nbsp;|&nbsp;
+            ⏰ @Model.StartTime.ToString("HH:mm")
+        </p>
+        <p class="text-muted small mb-2">
+            💰 @(Model.BudgetRange ?? "—") &nbsp;|&nbsp;
+            👥 @Model.CurrentMembers / @Model.MaxMembers người
+        </p>
+        @if (Model.Description != null)
+        {
+            <p class="card-text small text-truncate">@Model.Description</p>
+        }
+        @* Thêm sau dòng Description *@
+        @if (Model.HostName != null)
+        {
+            <p class="small mb-2" style="color:var(--gv-muted)">
+                🎙 Host: <strong style="color:var(--gv-txt)">@Model.HostName</strong>
+            </p>
+        }
+    </div>
+    <div class="card-footer bg-transparent border-0">
+        <a asp-controller="Trips" asp-action="Details" asp-route-id="@Model.Id"
+           class="btn btn-outline-primary btn-sm w-100">Xem chi tiết</a>
+    </div>
+</div>

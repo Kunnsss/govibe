@@ -1,0 +1,133 @@
+﻿@model List<GoVibe.ViewModels.VibePeopleMatchViewModel>
+@{
+    ViewData["Title"] = "Vibe People";
+}
+
+<div class="container mt-4">
+
+    <div class="d-flex justify-content-between align-items-center mb-2">
+        <h2>🌟 Vibe People</h2>
+        <a asp-controller="Message" asp-action="Inbox"
+           class="btn btn-outline-primary btn-sm">
+            💬 Tin nhắn
+        </a>
+    </div>
+
+    @* Giới hạn tin nhắn *@
+    <div class="alert @(ViewBag.Remaining > 5 ? "alert-info" : "alert-warning") mb-4">
+        <div class="d-flex justify-content-between align-items-center">
+            <span>
+                💬 Tin nhắn hôm nay: còn
+                <strong>@ViewBag.Remaining / @ViewBag.FreeLimit</strong>
+            </span>
+            @if (ViewBag.Remaining <= 5 && !(bool)ViewBag.HasPending)
+            {
+                @* Mới *@
+                <a asp-action="ConfirmBuyPackage" class="btn btn-warning btn-sm">
+                    🛒 Mua thêm gói
+                </a>
+            }
+            else if ((bool)ViewBag.HasPending)
+            {
+                <span class="badge bg-warning">Đang chờ duyệt gói</span>
+            }
+        </div>
+
+        @if (ViewBag.Remaining > 0)
+        {
+            <div class="progress mt-2" style="height:6px;border-radius:3px">
+                <div class="progress-bar"
+                     style="width:@(ViewBag.Remaining * 100 / ViewBag.FreeLimit)%;
+                                background:var(--gv-grad)">
+                </div>
+            </div>
+        }
+    </div>
+
+    @if (!Model.Any())
+    {
+        <div class="alert alert-light text-center py-5">
+            Chưa có ai phù hợp. Hãy cập nhật Vibe Profile để được gợi ý tốt hơn!
+        </div>
+    }
+    else
+    {
+        <div class="row g-3">
+            @foreach (var item in Model)
+            {
+                <div class="col-md-4 col-6">
+                    <div class="card h-100">
+                        <div class="card-body text-center">
+
+                            @* Avatar *@
+                            @if (item.Profile.User?.Avatar != null)
+                            {
+                                <img src="@item.Profile.User.Avatar"
+                                     class="rounded-circle mb-2"
+                                     width="60" height="60"
+                                     style="object-fit:cover" />
+                            }
+                            else
+                            {
+                                <div class="rounded-circle mx-auto mb-2 d-flex
+                                                        align-items-center justify-content-center fw-bold"
+                                     style="width:60px;height:60px;font-size:22px;
+                                                        background:var(--gv-grad);color:#fff">
+                                    @item.Profile.User?.Nickname?.Substring(0, 1).ToUpper()
+                                </div>
+                            }
+
+                            <h6 class="mb-1 fw-bold">@item.Profile.User?.Nickname</h6>
+                            <p class="text-muted small mb-2">
+                                📍 @item.Profile.User?.City
+                            </p>
+
+                            @* Điểm match *@
+                            <div style="font-size:12px;font-weight:700;margin-bottom:8px;
+                                                background:var(--gv-grad);
+                                                -webkit-background-clip:text;
+                                                -webkit-text-fill-color:transparent">
+                                ✦ @item.Score% phù hợp
+                            </div>
+
+                            @* Vibe chung *@
+                            @if (item.CommonVibes.Any())
+                            {
+                                <div style="display:flex;flex-wrap:wrap;gap:4px;
+                                                        justify-content:center;margin-bottom:8px">
+                                    @foreach (var v in item.CommonVibes.Take(3))
+                                    {
+                                        <span class="badge bg-primary" style="font-size:10px">
+                                            @v
+                                        </span>
+                                    }
+                                </div>
+                            }
+
+                            @* Sở thích chung *@
+                            @if (item.CommonInterests.Any())
+                            {
+                                <p class="text-muted small mb-2">
+                                    ❤️ @string.Join(", ", item.CommonInterests.Take(3))
+                                </p>
+                            }
+
+                        </div>
+                        <div class="card-footer bg-transparent border-0 d-flex gap-2">
+                            <a asp-action="Profile" asp-route-id="@item.Profile.UserId"
+                               class="btn btn-outline-primary btn-sm flex-fill">
+                                Xem profile
+                            </a>
+                            <a asp-controller="Message" asp-action="Chat"
+                               asp-route-userId="@item.Profile.UserId"
+                               class="btn btn-primary btn-sm flex-fill">
+                                💬 Nhắn tin
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            }
+        </div>
+    }
+
+</div>

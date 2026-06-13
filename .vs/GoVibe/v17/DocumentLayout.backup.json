@@ -1,0 +1,1853 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\ADMIN\\Desktop\\PRN222CLASS\\GoVibe\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{AC8A82F1-AE1F-4431-9413-B132FA399B72}|GoVibe\\GoVibe.csproj|c:\\users\\admin\\desktop\\prn222class\\govibe\\govibe\\controllers\\admincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AC8A82F1-AE1F-4431-9413-B132FA399B72}|GoVibe\\GoVibe.csproj|solutionrelative:govibe\\controllers\\admincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AC8A82F1-AE1F-4431-9413-B132FA399B72}|GoVibe\\GoVibe.csproj|c:\\users\\admin\\desktop\\prn222class\\govibe\\govibe\\views\\admin\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{AC8A82F1-AE1F-4431-9413-B132FA399B72}|GoVibe\\GoVibe.csproj|solutionrelative:govibe\\views\\admin\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AC8A82F1-AE1F-4431-9413-B132FA399B72}|GoVibe\\GoVibe.csproj|c:\\users\\admin\\desktop\\prn222class\\govibe\\govibe\\views\\vibepeople\\discover.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{AC8A82F1-AE1F-4431-9413-B132FA399B72}|GoVibe\\GoVibe.csproj|solutionrelative:govibe\\views\\vibepeople\\discover.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AC8A82F1-AE1F-4431-9413-B132FA399B72}|GoVibe\\GoVibe.csproj|c:\\users\\admin\\desktop\\prn222class\\govibe\\govibe\\views\\feedback\\rate.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{AC8A82F1-AE1F-4431-9413-B132FA399B72}|GoVibe\\GoVibe.csproj|solutionrelative:govibe\\views\\feedback\\rate.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AC8A82F1-AE1F-4431-9413-B132FA399B72}|GoVibe\\GoVibe.csproj|c:\\users\\admin\\desktop\\prn222class\\govibe\\govibe\\views\\admin\\trips.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{AC8A82F1-AE1F-4431-9413-B132FA399B72}|GoVibe\\GoVibe.csproj|solutionrelative:govibe\\views\\admin\\trips.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AC8A82F1-AE1F-4431-9413-B132FA399B72}|GoVibe\\GoVibe.csproj|c:\\users\\admin\\desktop\\prn222class\\govibe\\govibe\\views\\trips\\_tripcard.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{AC8A82F1-AE1F-4431-9413-B132FA399B72}|GoVibe\\GoVibe.csproj|solutionrelative:govibe\\views\\trips\\_tripcard.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AC8A82F1-AE1F-4431-9413-B132FA399B72}|GoVibe\\GoVibe.csproj|c:\\users\\admin\\desktop\\prn222class\\govibe\\govibe\\views\\trips\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{AC8A82F1-AE1F-4431-9413-B132FA399B72}|GoVibe\\GoVibe.csproj|solutionrelative:govibe\\views\\trips\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AC8A82F1-AE1F-4431-9413-B132FA399B72}|GoVibe\\GoVibe.csproj|c:\\users\\admin\\desktop\\prn222class\\govibe\\govibe\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{AC8A82F1-AE1F-4431-9413-B132FA399B72}|GoVibe\\GoVibe.csproj|solutionrelative:govibe\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AC8A82F1-AE1F-4431-9413-B132FA399B72}|GoVibe\\GoVibe.csproj|c:\\users\\admin\\desktop\\prn222class\\govibe\\govibe\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{AC8A82F1-AE1F-4431-9413-B132FA399B72}|GoVibe\\GoVibe.csproj|solutionrelative:govibe\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AC8A82F1-AE1F-4431-9413-B132FA399B72}|GoVibe\\GoVibe.csproj|c:\\users\\admin\\desktop\\prn222class\\govibe\\govibe\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{AC8A82F1-AE1F-4431-9413-B132FA399B72}|GoVibe\\GoVibe.csproj|solutionrelative:govibe\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AC8A82F1-AE1F-4431-9413-B132FA399B72}|GoVibe\\GoVibe.csproj|c:\\users\\admin\\desktop\\prn222class\\govibe\\govibe\\controllers\\messagecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AC8A82F1-AE1F-4431-9413-B132FA399B72}|GoVibe\\GoVibe.csproj|solutionrelative:govibe\\controllers\\messagecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AC8A82F1-AE1F-4431-9413-B132FA399B72}|GoVibe\\GoVibe.csproj|c:\\users\\admin\\desktop\\prn222class\\govibe\\govibe\\views\\admin\\messagesettings.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{AC8A82F1-AE1F-4431-9413-B132FA399B72}|GoVibe\\GoVibe.csproj|solutionrelative:govibe\\views\\admin\\messagesettings.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AC8A82F1-AE1F-4431-9413-B132FA399B72}|GoVibe\\GoVibe.csproj|c:\\users\\admin\\desktop\\prn222class\\govibe\\govibe\\views\\vibepeople\\confirmbuypackage.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{AC8A82F1-AE1F-4431-9413-B132FA399B72}|GoVibe\\GoVibe.csproj|solutionrelative:govibe\\views\\vibepeople\\confirmbuypackage.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AC8A82F1-AE1F-4431-9413-B132FA399B72}|GoVibe\\GoVibe.csproj|c:\\users\\admin\\desktop\\prn222class\\govibe\\govibe\\models\\messagesetting.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AC8A82F1-AE1F-4431-9413-B132FA399B72}|GoVibe\\GoVibe.csproj|solutionrelative:govibe\\models\\messagesetting.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AC8A82F1-AE1F-4431-9413-B132FA399B72}|GoVibe\\GoVibe.csproj|c:\\users\\admin\\desktop\\prn222class\\govibe\\govibe\\data\\govibedbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AC8A82F1-AE1F-4431-9413-B132FA399B72}|GoVibe\\GoVibe.csproj|solutionrelative:govibe\\data\\govibedbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AC8A82F1-AE1F-4431-9413-B132FA399B72}|GoVibe\\GoVibe.csproj|c:\\users\\admin\\desktop\\prn222class\\govibe\\govibe\\controllers\\vibepeoplecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AC8A82F1-AE1F-4431-9413-B132FA399B72}|GoVibe\\GoVibe.csproj|solutionrelative:govibe\\controllers\\vibepeoplecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AC8A82F1-AE1F-4431-9413-B132FA399B72}|GoVibe\\GoVibe.csproj|c:\\users\\admin\\desktop\\prn222class\\govibe\\govibe\\views\\message\\chat.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{AC8A82F1-AE1F-4431-9413-B132FA399B72}|GoVibe\\GoVibe.csproj|solutionrelative:govibe\\views\\message\\chat.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AC8A82F1-AE1F-4431-9413-B132FA399B72}|GoVibe\\GoVibe.csproj|c:\\users\\admin\\desktop\\prn222class\\govibe\\govibe\\models\\blockmatch.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AC8A82F1-AE1F-4431-9413-B132FA399B72}|GoVibe\\GoVibe.csproj|solutionrelative:govibe\\models\\blockmatch.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AC8A82F1-AE1F-4431-9413-B132FA399B72}|GoVibe\\GoVibe.csproj|c:\\users\\admin\\desktop\\prn222class\\govibe\\govibe\\models\\message.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AC8A82F1-AE1F-4431-9413-B132FA399B72}|GoVibe\\GoVibe.csproj|solutionrelative:govibe\\models\\message.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AC8A82F1-AE1F-4431-9413-B132FA399B72}|GoVibe\\GoVibe.csproj|c:\\users\\admin\\desktop\\prn222class\\govibe\\govibe\\views\\message\\inbox.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{AC8A82F1-AE1F-4431-9413-B132FA399B72}|GoVibe\\GoVibe.csproj|solutionrelative:govibe\\views\\message\\inbox.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AC8A82F1-AE1F-4431-9413-B132FA399B72}|GoVibe\\GoVibe.csproj|c:\\users\\admin\\desktop\\prn222class\\govibe\\govibe\\viewmodels\\chatviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AC8A82F1-AE1F-4431-9413-B132FA399B72}|GoVibe\\GoVibe.csproj|solutionrelative:govibe\\viewmodels\\chatviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AC8A82F1-AE1F-4431-9413-B132FA399B72}|GoVibe\\GoVibe.csproj|c:\\users\\admin\\desktop\\prn222class\\govibe\\govibe\\views\\vibepeople\\profile.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{AC8A82F1-AE1F-4431-9413-B132FA399B72}|GoVibe\\GoVibe.csproj|solutionrelative:govibe\\views\\vibepeople\\profile.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AC8A82F1-AE1F-4431-9413-B132FA399B72}|GoVibe\\GoVibe.csproj|c:\\users\\admin\\desktop\\prn222class\\govibe\\govibe\\views\\vibepeople\\consent.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{AC8A82F1-AE1F-4431-9413-B132FA399B72}|GoVibe\\GoVibe.csproj|solutionrelative:govibe\\views\\vibepeople\\consent.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AC8A82F1-AE1F-4431-9413-B132FA399B72}|GoVibe\\GoVibe.csproj|c:\\users\\admin\\desktop\\prn222class\\govibe\\govibe\\viewmodels\\vibepeopleviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AC8A82F1-AE1F-4431-9413-B132FA399B72}|GoVibe\\GoVibe.csproj|solutionrelative:govibe\\viewmodels\\vibepeopleviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AC8A82F1-AE1F-4431-9413-B132FA399B72}|GoVibe\\GoVibe.csproj|c:\\users\\admin\\desktop\\prn222class\\govibe\\govibe\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AC8A82F1-AE1F-4431-9413-B132FA399B72}|GoVibe\\GoVibe.csproj|solutionrelative:govibe\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AC8A82F1-AE1F-4431-9413-B132FA399B72}|GoVibe\\GoVibe.csproj|c:\\users\\admin\\desktop\\prn222class\\govibe\\govibe\\hubs\\chathub.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AC8A82F1-AE1F-4431-9413-B132FA399B72}|GoVibe\\GoVibe.csproj|solutionrelative:govibe\\hubs\\chathub.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AC8A82F1-AE1F-4431-9413-B132FA399B72}|GoVibe\\GoVibe.csproj|c:\\users\\admin\\desktop\\prn222class\\govibe\\govibe\\models\\vibematchconsent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AC8A82F1-AE1F-4431-9413-B132FA399B72}|GoVibe\\GoVibe.csproj|solutionrelative:govibe\\models\\vibematchconsent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AC8A82F1-AE1F-4431-9413-B132FA399B72}|GoVibe\\GoVibe.csproj|c:\\users\\admin\\desktop\\prn222class\\govibe\\govibe\\models\\messagepackage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AC8A82F1-AE1F-4431-9413-B132FA399B72}|GoVibe\\GoVibe.csproj|solutionrelative:govibe\\models\\messagepackage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AC8A82F1-AE1F-4431-9413-B132FA399B72}|GoVibe\\GoVibe.csproj|c:\\users\\admin\\desktop\\prn222class\\govibe\\govibe\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AC8A82F1-AE1F-4431-9413-B132FA399B72}|GoVibe\\GoVibe.csproj|solutionrelative:govibe\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AC8A82F1-AE1F-4431-9413-B132FA399B72}|GoVibe\\GoVibe.csproj|c:\\users\\admin\\desktop\\prn222class\\govibe\\govibe\\models\\joinrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AC8A82F1-AE1F-4431-9413-B132FA399B72}|GoVibe\\GoVibe.csproj|solutionrelative:govibe\\models\\joinrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AC8A82F1-AE1F-4431-9413-B132FA399B72}|GoVibe\\GoVibe.csproj|c:\\users\\admin\\desktop\\prn222class\\govibe\\govibe\\wwwroot\\css\\govibe.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{AC8A82F1-AE1F-4431-9413-B132FA399B72}|GoVibe\\GoVibe.csproj|solutionrelative:govibe\\wwwroot\\css\\govibe.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AC8A82F1-AE1F-4431-9413-B132FA399B72}|GoVibe\\GoVibe.csproj|c:\\users\\admin\\desktop\\prn222class\\govibe\\govibe\\views\\trips\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{AC8A82F1-AE1F-4431-9413-B132FA399B72}|GoVibe\\GoVibe.csproj|solutionrelative:govibe\\views\\trips\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AC8A82F1-AE1F-4431-9413-B132FA399B72}|GoVibe\\GoVibe.csproj|c:\\users\\admin\\desktop\\prn222class\\govibe\\govibe\\controllers\\tripscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AC8A82F1-AE1F-4431-9413-B132FA399B72}|GoVibe\\GoVibe.csproj|solutionrelative:govibe\\controllers\\tripscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AC8A82F1-AE1F-4431-9413-B132FA399B72}|GoVibe\\GoVibe.csproj|c:\\users\\admin\\desktop\\prn222class\\govibe\\govibe\\viewmodels\\tripsindexviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AC8A82F1-AE1F-4431-9413-B132FA399B72}|GoVibe\\GoVibe.csproj|solutionrelative:govibe\\viewmodels\\tripsindexviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AC8A82F1-AE1F-4431-9413-B132FA399B72}|GoVibe\\GoVibe.csproj|c:\\users\\admin\\desktop\\prn222class\\govibe\\govibe\\views\\trips\\mytrips.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{AC8A82F1-AE1F-4431-9413-B132FA399B72}|GoVibe\\GoVibe.csproj|solutionrelative:govibe\\views\\trips\\mytrips.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AC8A82F1-AE1F-4431-9413-B132FA399B72}|GoVibe\\GoVibe.csproj|c:\\users\\admin\\desktop\\prn222class\\govibe\\govibe\\viewmodels\\mytripsviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AC8A82F1-AE1F-4431-9413-B132FA399B72}|GoVibe\\GoVibe.csproj|solutionrelative:govibe\\viewmodels\\mytripsviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AC8A82F1-AE1F-4431-9413-B132FA399B72}|GoVibe\\GoVibe.csproj|c:\\users\\admin\\desktop\\prn222class\\govibe\\govibe\\views\\report\\myreports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{AC8A82F1-AE1F-4431-9413-B132FA399B72}|GoVibe\\GoVibe.csproj|solutionrelative:govibe\\views\\report\\myreports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AC8A82F1-AE1F-4431-9413-B132FA399B72}|GoVibe\\GoVibe.csproj|c:\\users\\admin\\desktop\\prn222class\\govibe\\govibe\\viewmodels\\tripdetailviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AC8A82F1-AE1F-4431-9413-B132FA399B72}|GoVibe\\GoVibe.csproj|solutionrelative:govibe\\viewmodels\\tripdetailviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AC8A82F1-AE1F-4431-9413-B132FA399B72}|GoVibe\\GoVibe.csproj|c:\\users\\admin\\desktop\\prn222class\\govibe\\govibe\\views\\shared\\_starinput.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{AC8A82F1-AE1F-4431-9413-B132FA399B72}|GoVibe\\GoVibe.csproj|solutionrelative:govibe\\views\\shared\\_starinput.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AC8A82F1-AE1F-4431-9413-B132FA399B72}|GoVibe\\GoVibe.csproj|c:\\users\\admin\\desktop\\prn222class\\govibe\\govibe\\views\\admin\\edittrip.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{AC8A82F1-AE1F-4431-9413-B132FA399B72}|GoVibe\\GoVibe.csproj|solutionrelative:govibe\\views\\admin\\edittrip.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AC8A82F1-AE1F-4431-9413-B132FA399B72}|GoVibe\\GoVibe.csproj|c:\\users\\admin\\desktop\\prn222class\\govibe\\govibe\\views\\admin\\requests.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{AC8A82F1-AE1F-4431-9413-B132FA399B72}|GoVibe\\GoVibe.csproj|solutionrelative:govibe\\views\\admin\\requests.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AC8A82F1-AE1F-4431-9413-B132FA399B72}|GoVibe\\GoVibe.csproj|c:\\users\\admin\\desktop\\prn222class\\govibe\\govibe\\views\\report\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{AC8A82F1-AE1F-4431-9413-B132FA399B72}|GoVibe\\GoVibe.csproj|solutionrelative:govibe\\views\\report\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AC8A82F1-AE1F-4431-9413-B132FA399B72}|GoVibe\\GoVibe.csproj|c:\\users\\admin\\desktop\\prn222class\\govibe\\govibe\\viewmodels\\reportviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AC8A82F1-AE1F-4431-9413-B132FA399B72}|GoVibe\\GoVibe.csproj|solutionrelative:govibe\\viewmodels\\reportviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AC8A82F1-AE1F-4431-9413-B132FA399B72}|GoVibe\\GoVibe.csproj|c:\\users\\admin\\desktop\\prn222class\\govibe\\govibe\\controllers\\reportcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AC8A82F1-AE1F-4431-9413-B132FA399B72}|GoVibe\\GoVibe.csproj|solutionrelative:govibe\\controllers\\reportcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AC8A82F1-AE1F-4431-9413-B132FA399B72}|GoVibe\\GoVibe.csproj|c:\\users\\admin\\desktop\\prn222class\\govibe\\govibe\\controllers\\feedbackcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AC8A82F1-AE1F-4431-9413-B132FA399B72}|GoVibe\\GoVibe.csproj|solutionrelative:govibe\\controllers\\feedbackcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AC8A82F1-AE1F-4431-9413-B132FA399B72}|GoVibe\\GoVibe.csproj|c:\\users\\admin\\desktop\\prn222class\\govibe\\govibe\\viewmodels\\feedbackviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AC8A82F1-AE1F-4431-9413-B132FA399B72}|GoVibe\\GoVibe.csproj|solutionrelative:govibe\\viewmodels\\feedbackviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AC8A82F1-AE1F-4431-9413-B132FA399B72}|GoVibe\\GoVibe.csproj|c:\\users\\admin\\desktop\\prn222class\\govibe\\govibe\\viewmodels\\admindashboardviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AC8A82F1-AE1F-4431-9413-B132FA399B72}|GoVibe\\GoVibe.csproj|solutionrelative:govibe\\viewmodels\\admindashboardviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AC8A82F1-AE1F-4431-9413-B132FA399B72}|GoVibe\\GoVibe.csproj|c:\\users\\admin\\desktop\\prn222class\\govibe\\govibe\\viewmodels\\loginviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AC8A82F1-AE1F-4431-9413-B132FA399B72}|GoVibe\\GoVibe.csproj|solutionrelative:govibe\\viewmodels\\loginviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AC8A82F1-AE1F-4431-9413-B132FA399B72}|GoVibe\\GoVibe.csproj|c:\\users\\admin\\desktop\\prn222class\\govibe\\govibe\\views\\admin\\reports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{AC8A82F1-AE1F-4431-9413-B132FA399B72}|GoVibe\\GoVibe.csproj|solutionrelative:govibe\\views\\admin\\reports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AC8A82F1-AE1F-4431-9413-B132FA399B72}|GoVibe\\GoVibe.csproj|c:\\users\\admin\\desktop\\prn222class\\govibe\\govibe\\views\\admin\\users.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{AC8A82F1-AE1F-4431-9413-B132FA399B72}|GoVibe\\GoVibe.csproj|solutionrelative:govibe\\views\\admin\\users.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AC8A82F1-AE1F-4431-9413-B132FA399B72}|GoVibe\\GoVibe.csproj|c:\\users\\admin\\desktop\\prn222class\\govibe\\govibe\\views\\admin\\createtrip.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{AC8A82F1-AE1F-4431-9413-B132FA399B72}|GoVibe\\GoVibe.csproj|solutionrelative:govibe\\views\\admin\\createtrip.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AC8A82F1-AE1F-4431-9413-B132FA399B72}|GoVibe\\GoVibe.csproj|c:\\users\\admin\\desktop\\prn222class\\govibe\\govibe\\viewmodels\\tripformviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AC8A82F1-AE1F-4431-9413-B132FA399B72}|GoVibe\\GoVibe.csproj|solutionrelative:govibe\\viewmodels\\tripformviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AC8A82F1-AE1F-4431-9413-B132FA399B72}|GoVibe\\GoVibe.csproj|c:\\users\\admin\\desktop\\prn222class\\govibe\\govibe\\views\\vibeprofile\\createprofile.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{AC8A82F1-AE1F-4431-9413-B132FA399B72}|GoVibe\\GoVibe.csproj|solutionrelative:govibe\\views\\vibeprofile\\createprofile.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AC8A82F1-AE1F-4431-9413-B132FA399B72}|GoVibe\\GoVibe.csproj|c:\\users\\admin\\desktop\\prn222class\\govibe\\govibe\\views\\vibeprofile\\editprofile.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{AC8A82F1-AE1F-4431-9413-B132FA399B72}|GoVibe\\GoVibe.csproj|solutionrelative:govibe\\views\\vibeprofile\\editprofile.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AC8A82F1-AE1F-4431-9413-B132FA399B72}|GoVibe\\GoVibe.csproj|c:\\users\\admin\\desktop\\prn222class\\govibe\\govibe\\viewmodels\\vibeprofileviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AC8A82F1-AE1F-4431-9413-B132FA399B72}|GoVibe\\GoVibe.csproj|solutionrelative:govibe\\viewmodels\\vibeprofileviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AC8A82F1-AE1F-4431-9413-B132FA399B72}|GoVibe\\GoVibe.csproj|c:\\users\\admin\\desktop\\prn222class\\govibe\\govibe\\controllers\\vibeprofilecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AC8A82F1-AE1F-4431-9413-B132FA399B72}|GoVibe\\GoVibe.csproj|solutionrelative:govibe\\controllers\\vibeprofilecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AC8A82F1-AE1F-4431-9413-B132FA399B72}|GoVibe\\GoVibe.csproj|c:\\users\\admin\\desktop\\prn222class\\govibe\\govibe\\views\\account\\accessdenied.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{AC8A82F1-AE1F-4431-9413-B132FA399B72}|GoVibe\\GoVibe.csproj|solutionrelative:govibe\\views\\account\\accessdenied.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AC8A82F1-AE1F-4431-9413-B132FA399B72}|GoVibe\\GoVibe.csproj|c:\\users\\admin\\desktop\\prn222class\\govibe\\govibe\\views\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{AC8A82F1-AE1F-4431-9413-B132FA399B72}|GoVibe\\GoVibe.csproj|solutionrelative:govibe\\views\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AC8A82F1-AE1F-4431-9413-B132FA399B72}|GoVibe\\GoVibe.csproj|c:\\users\\admin\\desktop\\prn222class\\govibe\\govibe\\views\\account\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{AC8A82F1-AE1F-4431-9413-B132FA399B72}|GoVibe\\GoVibe.csproj|solutionrelative:govibe\\views\\account\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AC8A82F1-AE1F-4431-9413-B132FA399B72}|GoVibe\\GoVibe.csproj|c:\\users\\admin\\desktop\\prn222class\\govibe\\govibe\\viewmodels\\registerviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AC8A82F1-AE1F-4431-9413-B132FA399B72}|GoVibe\\GoVibe.csproj|solutionrelative:govibe\\viewmodels\\registerviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AC8A82F1-AE1F-4431-9413-B132FA399B72}|GoVibe\\GoVibe.csproj|c:\\users\\admin\\desktop\\prn222class\\govibe\\govibe\\models\\vibeprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AC8A82F1-AE1F-4431-9413-B132FA399B72}|GoVibe\\GoVibe.csproj|solutionrelative:govibe\\models\\vibeprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AC8A82F1-AE1F-4431-9413-B132FA399B72}|GoVibe\\GoVibe.csproj|c:\\users\\admin\\desktop\\prn222class\\govibe\\govibe\\models\\tripmember.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AC8A82F1-AE1F-4431-9413-B132FA399B72}|GoVibe\\GoVibe.csproj|solutionrelative:govibe\\models\\tripmember.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AC8A82F1-AE1F-4431-9413-B132FA399B72}|GoVibe\\GoVibe.csproj|c:\\users\\admin\\desktop\\prn222class\\govibe\\govibe\\models\\trip.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AC8A82F1-AE1F-4431-9413-B132FA399B72}|GoVibe\\GoVibe.csproj|solutionrelative:govibe\\models\\trip.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AC8A82F1-AE1F-4431-9413-B132FA399B72}|GoVibe\\GoVibe.csproj|c:\\users\\admin\\desktop\\prn222class\\govibe\\govibe\\models\\report.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AC8A82F1-AE1F-4431-9413-B132FA399B72}|GoVibe\\GoVibe.csproj|solutionrelative:govibe\\models\\report.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AC8A82F1-AE1F-4431-9413-B132FA399B72}|GoVibe\\GoVibe.csproj|c:\\users\\admin\\desktop\\prn222class\\govibe\\govibe\\models\\feedback.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AC8A82F1-AE1F-4431-9413-B132FA399B72}|GoVibe\\GoVibe.csproj|solutionrelative:govibe\\models\\feedback.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 175,
+          "SelectedChildIndex": 166,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:132:0:{13b12e3e-c1b4-4539-9371-4fe9a0d523fc}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{13b12e3e-c1b4-4539-9371-4fe9a0d523fc}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:130:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{4a9b7e51-aa16-11d0-a8c5-00a0c921a4d2}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{e8b06f52-6d01-11d2-aa7d-00c04f990343}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:131:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:2:0:{e8b06f52-6d01-11d2-aa7d-00c04f990343}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{873151d0-cf2e-48cc-b4bf-ad0394f6a3c3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1377497384:0:{83107a3e-496a-485e-b455-16ddb978e55e}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:15:0:{e8b06f52-6d01-11d2-aa7d-00c04f990343}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:16:0:{e8b06f52-6d01-11d2-aa7d-00c04f990343}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:17:0:{e8b06f52-6d01-11d2-aa7d-00c04f990343}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:14:0:{e8b06f52-6d01-11d2-aa7d-00c04f990343}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:13:0:{e8b06f52-6d01-11d2-aa7d-00c04f990343}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:12:0:{e8b06f52-6d01-11d2-aa7d-00c04f990343}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:11:0:{e8b06f52-6d01-11d2-aa7d-00c04f990343}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:10:0:{e8b06f52-6d01-11d2-aa7d-00c04f990343}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:9:0:{e8b06f52-6d01-11d2-aa7d-00c04f990343}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:8:0:{e8b06f52-6d01-11d2-aa7d-00c04f990343}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:7:0:{e8b06f52-6d01-11d2-aa7d-00c04f990343}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:6:0:{e8b06f52-6d01-11d2-aa7d-00c04f990343}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:5:0:{e8b06f52-6d01-11d2-aa7d-00c04f990343}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:4:0:{e8b06f52-6d01-11d2-aa7d-00c04f990343}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:3:0:{e8b06f52-6d01-11d2-aa7d-00c04f990343}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{e1b7d1f8-9b3c-49b1-8f4f-bfc63a88835d}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{588470cc-84f8-4a57-9ac4-86bca0625ff4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1928210406:0:{bf84ea66-d821-4dba-b1b1-2777d8574775}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:350743133:0:{bf84ea66-d821-4dba-b1b1-2777d8574775}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:132:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:2:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:3:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:4:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:6:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:23:0:{e8034f19-ab72-4f06-83fd-f6832b41aa63}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:29:0:{e8034f19-ab72-4f06-83fd-f6832b41aa63}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:12:0:{2456bd12-ecf7-4988-a4a6-67d49173f565}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:13:0:{2456bd12-ecf7-4988-a4a6-67d49173f565}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{28836128-fc2c-11d2-a433-00c04f72d18a}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{6324226f-61b6-4f28-92ee-18d4b5fe1e48}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:34:0:{e8034f19-ab72-4f06-83fd-f6832b41aa63}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:133:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:134:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:133:0:{13b12e3e-c1b4-4539-9371-4fe9a0d523fc}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:134:0:{13b12e3e-c1b4-4539-9371-4fe9a0d523fc}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{e8b06f53-6d01-11d2-aa7d-00c04f990343}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:134:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:135:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:136:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:137:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:138:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{e506b91c-c606-466a-90a9-123d1d1e12b3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{74946827-37a0-11d2-a273-00c04f8ef4ff}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{f5cd1b51-c771-5648-966f-646d419b1e7c}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:133:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:41:0:{e8034f19-ab72-4f06-83fd-f6832b41aa63}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:30:0:{e8034f19-ab72-4f06-83fd-f6832b41aa63}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{13b12e3e-c1b4-4539-9371-4fe9a0d523fc}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:147:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:148:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:144:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:146:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:142:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:136:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:138:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:130:0:{13b12e3e-c1b4-4539-9371-4fe9a0d523fc}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:135:0:{13b12e3e-c1b4-4539-9371-4fe9a0d523fc}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:139:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:137:0:{13b12e3e-c1b4-4539-9371-4fe9a0d523fc}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:138:0:{13b12e3e-c1b4-4539-9371-4fe9a0d523fc}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:38:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:69:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:130:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:131:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:132:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:27:0:{e8034f19-ab72-4f06-83fd-f6832b41aa63}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{75188d03-9892-4ae2-abf1-207126247ce5}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:436189107:0:{83107a3e-496a-485e-b455-16ddb978e55e}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:70:0:{e8034f19-ab72-4f06-83fd-f6832b41aa63}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:71:0:{e8034f19-ab72-4f06-83fd-f6832b41aa63}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:69:0:{e8034f19-ab72-4f06-83fd-f6832b41aa63}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:73:0:{e8034f19-ab72-4f06-83fd-f6832b41aa63}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:72:0:{e8034f19-ab72-4f06-83fd-f6832b41aa63}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:54:0:{e8034f19-ab72-4f06-83fd-f6832b41aa63}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:63:0:{e8034f19-ab72-4f06-83fd-f6832b41aa63}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:64:0:{e8034f19-ab72-4f06-83fd-f6832b41aa63}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:65:0:{e8034f19-ab72-4f06-83fd-f6832b41aa63}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:144:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:146:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:148:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:149:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:150:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:151:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:152:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:153:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:154:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{0504ff91-9d61-11d0-a794-00a0c9110051}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{004be353-6879-467c-9d1e-9ac23cdf6d49}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:16:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:10:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:26:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:28:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:125:0:{e8034f19-ab72-4f06-83fd-f6832b41aa63}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{e5c86464-96be-4d7c-9a8b-abcb3bbf5f92}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:5:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:19:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:18:0:{e8034f19-ab72-4f06-83fd-f6832b41aa63}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:20:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:20:0:{e8034f19-ab72-4f06-83fd-f6832b41aa63}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:21:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:23:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:17:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{25f7e850-ffa1-11d0-b63f-00a0c922e851}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{e8034f19-ab72-4f06-83fd-f6832b41aa63}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:132:0:{e8034f19-ab72-4f06-83fd-f6832b41aa63}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{fabf9319-47eb-497e-b8f6-d9f73fba5f55}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:27:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{99a11807-c5db-4877-ad35-09b56a044012}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{9a7cebbb-dc5c-4986-bc49-962da46aa506}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:11:0:{2456bd12-ecf7-4988-a4a6-67d49173f565}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:141:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:143:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:145:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:147:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:131:0:{13b12e3e-c1b4-4539-9371-4fe9a0d523fc}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:145:0:{e8034f19-ab72-4f06-83fd-f6832b41aa63}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:146:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:142:0:{e8034f19-ab72-4f06-83fd-f6832b41aa63}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:30:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:29:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{26341fe2-71dd-46fd-bb1b-2e51a92a0d64}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:34:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{80c411e8-fd5e-4b16-914b-0d9d84172cc1}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{c93a910a-0fa6-4307-93a4-f2bd61ec7828}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:31:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:147:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:146:0:{e8034f19-ab72-4f06-83fd-f6832b41aa63}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:147:0:{e8034f19-ab72-4f06-83fd-f6832b41aa63}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:130:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:134:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:133:0:{e8034f19-ab72-4f06-83fd-f6832b41aa63}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:131:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:135:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:36:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:40:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:41:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:14:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:15:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\Desktop\\PRN222CLASS\\GoVibe\\GoVibe\\Views\\Admin\\Index.cshtml",
+              "RelativeDocumentMoniker": "GoVibe\\Views\\Admin\\Index.cshtml",
+              "ToolTip": "C:\\Users\\ADMIN\\Desktop\\PRN222CLASS\\GoVibe\\GoVibe\\Views\\Admin\\Index.cshtml",
+              "RelativeToolTip": "GoVibe\\Views\\Admin\\Index.cshtml",
+              "ViewState": "AgIAADkAAAAAAAAAAAAQwIMAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-26T09:03:28.526Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\Desktop\\PRN222CLASS\\GoVibe\\GoVibe\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "GoVibe\\Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\Users\\ADMIN\\Desktop\\PRN222CLASS\\GoVibe\\GoVibe\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "GoVibe\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAADAAAAAAAAAAAAAAAD0AAABFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-28T19:35:39.93Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Rate.cshtml",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\Desktop\\PRN222CLASS\\GoVibe\\GoVibe\\Views\\Feedback\\Rate.cshtml",
+              "RelativeDocumentMoniker": "GoVibe\\Views\\Feedback\\Rate.cshtml",
+              "ToolTip": "C:\\Users\\ADMIN\\Desktop\\PRN222CLASS\\GoVibe\\GoVibe\\Views\\Feedback\\Rate.cshtml",
+              "RelativeToolTip": "GoVibe\\Views\\Feedback\\Rate.cshtml",
+              "ViewState": "AgIAAKoAAAAAAAAAAAAAAL0AAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-26T09:14:06.291Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\Desktop\\PRN222CLASS\\GoVibe\\GoVibe\\Views\\Trips\\Details.cshtml",
+              "RelativeDocumentMoniker": "GoVibe\\Views\\Trips\\Details.cshtml",
+              "ToolTip": "C:\\Users\\ADMIN\\Desktop\\PRN222CLASS\\GoVibe\\GoVibe\\Views\\Trips\\Details.cshtml",
+              "RelativeToolTip": "GoVibe\\Views\\Trips\\Details.cshtml",
+              "ViewState": "AgIAADIAAAAAAAAAAADwv0UAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-26T08:56:01.188Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "_TripCard.cshtml",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\Desktop\\PRN222CLASS\\GoVibe\\GoVibe\\Views\\Trips\\_TripCard.cshtml",
+              "RelativeDocumentMoniker": "GoVibe\\Views\\Trips\\_TripCard.cshtml",
+              "ToolTip": "C:\\Users\\ADMIN\\Desktop\\PRN222CLASS\\GoVibe\\GoVibe\\Views\\Trips\\_TripCard.cshtml",
+              "RelativeToolTip": "GoVibe\\Views\\Trips\\_TripCard.cshtml",
+              "ViewState": "AgIAABIAAAAAAAAAAAAAACAAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-26T08:55:38.732Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Trips.cshtml",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\Desktop\\PRN222CLASS\\GoVibe\\GoVibe\\Views\\Admin\\Trips.cshtml",
+              "RelativeDocumentMoniker": "GoVibe\\Views\\Admin\\Trips.cshtml",
+              "ToolTip": "C:\\Users\\ADMIN\\Desktop\\PRN222CLASS\\GoVibe\\GoVibe\\Views\\Admin\\Trips.cshtml",
+              "RelativeToolTip": "GoVibe\\Views\\Admin\\Trips.cshtml",
+              "ViewState": "AgIAAKwAAAAAAAAAAADwv8MAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-26T09:04:24.227Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Discover.cshtml",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\Desktop\\PRN222CLASS\\GoVibe\\GoVibe\\Views\\VibePeople\\Discover.cshtml",
+              "RelativeDocumentMoniker": "GoVibe\\Views\\VibePeople\\Discover.cshtml",
+              "ToolTip": "C:\\Users\\ADMIN\\Desktop\\PRN222CLASS\\GoVibe\\GoVibe\\Views\\VibePeople\\Discover.cshtml",
+              "RelativeToolTip": "GoVibe\\Views\\VibePeople\\Discover.cshtml",
+              "ViewState": "AgIAABUAAAAAAAAAAAAAwBsAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-05T07:47:44.32Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "AdminController.cs",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\Desktop\\PRN222CLASS\\GoVibe\\GoVibe\\Controllers\\AdminController.cs",
+              "RelativeDocumentMoniker": "GoVibe\\Controllers\\AdminController.cs",
+              "ToolTip": "C:\\Users\\ADMIN\\Desktop\\PRN222CLASS\\GoVibe\\GoVibe\\Controllers\\AdminController.cs",
+              "RelativeToolTip": "GoVibe\\Controllers\\AdminController.cs",
+              "ViewState": "AgIAACEDAAAAAAAAAAAQwIgDAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-26T09:01:57.891Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\Desktop\\PRN222CLASS\\GoVibe\\GoVibe\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "GoVibe\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\ADMIN\\Desktop\\PRN222CLASS\\GoVibe\\GoVibe\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "GoVibe\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAFgAAAAAAAAAAAAQwG4AAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-26T08:38:36.786Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "MessageController.cs",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\Desktop\\PRN222CLASS\\GoVibe\\GoVibe\\Controllers\\MessageController.cs",
+              "RelativeDocumentMoniker": "GoVibe\\Controllers\\MessageController.cs",
+              "ToolTip": "C:\\Users\\ADMIN\\Desktop\\PRN222CLASS\\GoVibe\\GoVibe\\Controllers\\MessageController.cs",
+              "RelativeToolTip": "GoVibe\\Controllers\\MessageController.cs",
+              "ViewState": "AgIAAEAAAAAAAAAAAAAiwE4AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-05T07:46:14.17Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\Desktop\\PRN222CLASS\\GoVibe\\GoVibe\\appsettings.json",
+              "RelativeDocumentMoniker": "GoVibe\\appsettings.json",
+              "ToolTip": "C:\\Users\\ADMIN\\Desktop\\PRN222CLASS\\GoVibe\\GoVibe\\appsettings.json",
+              "RelativeToolTip": "GoVibe\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAABwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-05-26T08:26:26.473Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "MessageSetting.cs",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\Desktop\\PRN222CLASS\\GoVibe\\GoVibe\\Models\\MessageSetting.cs",
+              "RelativeDocumentMoniker": "GoVibe\\Models\\MessageSetting.cs",
+              "ToolTip": "C:\\Users\\ADMIN\\Desktop\\PRN222CLASS\\GoVibe\\GoVibe\\Models\\MessageSetting.cs",
+              "RelativeToolTip": "GoVibe\\Models\\MessageSetting.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAowBYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-05T07:41:09.768Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "GoVibeDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\Desktop\\PRN222CLASS\\GoVibe\\GoVibe\\Data\\GoVibeDbContext.cs",
+              "RelativeDocumentMoniker": "GoVibe\\Data\\GoVibeDbContext.cs",
+              "ToolTip": "C:\\Users\\ADMIN\\Desktop\\PRN222CLASS\\GoVibe\\GoVibe\\Data\\GoVibeDbContext.cs",
+              "RelativeToolTip": "GoVibe\\Data\\GoVibeDbContext.cs",
+              "ViewState": "AgIAAKEAAAAAAAAAAAAcwK8AAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-26T08:26:10.097Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "VibePeopleController.cs",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\Desktop\\PRN222CLASS\\GoVibe\\GoVibe\\Controllers\\VibePeopleController.cs",
+              "RelativeDocumentMoniker": "GoVibe\\Controllers\\VibePeopleController.cs",
+              "ToolTip": "C:\\Users\\ADMIN\\Desktop\\PRN222CLASS\\GoVibe\\GoVibe\\Controllers\\VibePeopleController.cs",
+              "RelativeToolTip": "GoVibe\\Controllers\\VibePeopleController.cs",
+              "ViewState": "AgIAAKIAAAAAAAAAAAAAwL8AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-05T07:45:37.511Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "MessageSettings.cshtml",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\Desktop\\PRN222CLASS\\GoVibe\\GoVibe\\Views\\Admin\\MessageSettings.cshtml",
+              "RelativeDocumentMoniker": "GoVibe\\Views\\Admin\\MessageSettings.cshtml",
+              "ToolTip": "C:\\Users\\ADMIN\\Desktop\\PRN222CLASS\\GoVibe\\GoVibe\\Views\\Admin\\MessageSettings.cshtml",
+              "RelativeToolTip": "GoVibe\\Views\\Admin\\MessageSettings.cshtml",
+              "ViewState": "AgIAAIgAAAAAAAAAAAAcwJMAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-05T07:51:35.312Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "ConfirmBuyPackage.cshtml",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\Desktop\\PRN222CLASS\\GoVibe\\GoVibe\\Views\\VibePeople\\ConfirmBuyPackage.cshtml",
+              "RelativeDocumentMoniker": "GoVibe\\Views\\VibePeople\\ConfirmBuyPackage.cshtml",
+              "ToolTip": "C:\\Users\\ADMIN\\Desktop\\PRN222CLASS\\GoVibe\\GoVibe\\Views\\VibePeople\\ConfirmBuyPackage.cshtml",
+              "RelativeToolTip": "GoVibe\\Views\\VibePeople\\ConfirmBuyPackage.cshtml",
+              "ViewState": "AgIAAFQAAAAAAAAAAAAYwGYAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-05T08:11:13.83Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Chat.cshtml",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\Desktop\\PRN222CLASS\\GoVibe\\GoVibe\\Views\\Message\\Chat.cshtml",
+              "RelativeDocumentMoniker": "GoVibe\\Views\\Message\\Chat.cshtml",
+              "ToolTip": "C:\\Users\\ADMIN\\Desktop\\PRN222CLASS\\GoVibe\\GoVibe\\Views\\Message\\Chat.cshtml",
+              "RelativeToolTip": "GoVibe\\Views\\Message\\Chat.cshtml",
+              "ViewState": "AgIAADEAAAAAAAAAAAAUwDoAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-05T07:48:33.037Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "BlockMatch.cs",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\Desktop\\PRN222CLASS\\GoVibe\\GoVibe\\Models\\BlockMatch.cs",
+              "RelativeDocumentMoniker": "GoVibe\\Models\\BlockMatch.cs",
+              "ToolTip": "C:\\Users\\ADMIN\\Desktop\\PRN222CLASS\\GoVibe\\GoVibe\\Models\\BlockMatch.cs",
+              "RelativeToolTip": "GoVibe\\Models\\BlockMatch.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-26T08:24:17.104Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Message.cs",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\Desktop\\PRN222CLASS\\GoVibe\\GoVibe\\Models\\Message.cs",
+              "RelativeDocumentMoniker": "GoVibe\\Models\\Message.cs",
+              "ToolTip": "C:\\Users\\ADMIN\\Desktop\\PRN222CLASS\\GoVibe\\GoVibe\\Models\\Message.cs",
+              "RelativeToolTip": "GoVibe\\Models\\Message.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-05T07:40:35.63Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "Profile.cshtml",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\Desktop\\PRN222CLASS\\GoVibe\\GoVibe\\Views\\VibePeople\\Profile.cshtml",
+              "RelativeDocumentMoniker": "GoVibe\\Views\\VibePeople\\Profile.cshtml",
+              "ToolTip": "C:\\Users\\ADMIN\\Desktop\\PRN222CLASS\\GoVibe\\GoVibe\\Views\\VibePeople\\Profile.cshtml",
+              "RelativeToolTip": "GoVibe\\Views\\VibePeople\\Profile.cshtml",
+              "ViewState": "AgIAAEkAAAAAAAAAAAAAwGsAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-05T07:48:04.212Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "ChatViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\Desktop\\PRN222CLASS\\GoVibe\\GoVibe\\ViewModels\\ChatViewModel.cs",
+              "RelativeDocumentMoniker": "GoVibe\\ViewModels\\ChatViewModel.cs",
+              "ToolTip": "C:\\Users\\ADMIN\\Desktop\\PRN222CLASS\\GoVibe\\GoVibe\\ViewModels\\ChatViewModel.cs",
+              "RelativeToolTip": "GoVibe\\ViewModels\\ChatViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-05T07:50:17.627Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Inbox.cshtml",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\Desktop\\PRN222CLASS\\GoVibe\\GoVibe\\Views\\Message\\Inbox.cshtml",
+              "RelativeDocumentMoniker": "GoVibe\\Views\\Message\\Inbox.cshtml",
+              "ToolTip": "C:\\Users\\ADMIN\\Desktop\\PRN222CLASS\\GoVibe\\GoVibe\\Views\\Message\\Inbox.cshtml",
+              "RelativeToolTip": "GoVibe\\Views\\Message\\Inbox.cshtml",
+              "ViewState": "AgIAACIAAAAAAAAAAAAAwEQAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-05T07:50:53.043Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "Consent.cshtml",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\Desktop\\PRN222CLASS\\GoVibe\\GoVibe\\Views\\VibePeople\\Consent.cshtml",
+              "RelativeDocumentMoniker": "GoVibe\\Views\\VibePeople\\Consent.cshtml",
+              "ToolTip": "C:\\Users\\ADMIN\\Desktop\\PRN222CLASS\\GoVibe\\GoVibe\\Views\\VibePeople\\Consent.cshtml",
+              "RelativeToolTip": "GoVibe\\Views\\VibePeople\\Consent.cshtml",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAAwC8AAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-05T07:47:20.185Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "VibePeopleViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\Desktop\\PRN222CLASS\\GoVibe\\GoVibe\\ViewModels\\VibePeopleViewModel.cs",
+              "RelativeDocumentMoniker": "GoVibe\\ViewModels\\VibePeopleViewModel.cs",
+              "ToolTip": "C:\\Users\\ADMIN\\Desktop\\PRN222CLASS\\GoVibe\\GoVibe\\ViewModels\\VibePeopleViewModel.cs",
+              "RelativeToolTip": "GoVibe\\ViewModels\\VibePeopleViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-05T07:46:37.882Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "ChatHub.cs",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\Desktop\\PRN222CLASS\\GoVibe\\GoVibe\\Hubs\\ChatHub.cs",
+              "RelativeDocumentMoniker": "GoVibe\\Hubs\\ChatHub.cs",
+              "ToolTip": "C:\\Users\\ADMIN\\Desktop\\PRN222CLASS\\GoVibe\\GoVibe\\Hubs\\ChatHub.cs",
+              "RelativeToolTip": "GoVibe\\Hubs\\ChatHub.cs",
+              "ViewState": "AgIAAEcAAAAAAAAAAAAAwGkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-05T07:43:32.209Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "VibeMatchConsent.cs",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\Desktop\\PRN222CLASS\\GoVibe\\GoVibe\\Models\\VibeMatchConsent.cs",
+              "RelativeDocumentMoniker": "GoVibe\\Models\\VibeMatchConsent.cs",
+              "ToolTip": "C:\\Users\\ADMIN\\Desktop\\PRN222CLASS\\GoVibe\\GoVibe\\Models\\VibeMatchConsent.cs",
+              "RelativeToolTip": "GoVibe\\Models\\VibeMatchConsent.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-05T07:41:24.924Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "MessagePackage.cs",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\Desktop\\PRN222CLASS\\GoVibe\\GoVibe\\Models\\MessagePackage.cs",
+              "RelativeDocumentMoniker": "GoVibe\\Models\\MessagePackage.cs",
+              "ToolTip": "C:\\Users\\ADMIN\\Desktop\\PRN222CLASS\\GoVibe\\GoVibe\\Models\\MessagePackage.cs",
+              "RelativeToolTip": "GoVibe\\Models\\MessagePackage.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-05T07:40:52.577Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\Desktop\\PRN222CLASS\\GoVibe\\GoVibe\\Program.cs",
+              "RelativeDocumentMoniker": "GoVibe\\Program.cs",
+              "ToolTip": "C:\\Users\\ADMIN\\Desktop\\PRN222CLASS\\GoVibe\\GoVibe\\Program.cs",
+              "RelativeToolTip": "GoVibe\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACYAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-26T08:27:38.532Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "JoinRequest.cs",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\Desktop\\PRN222CLASS\\GoVibe\\GoVibe\\Models\\JoinRequest.cs",
+              "RelativeDocumentMoniker": "GoVibe\\Models\\JoinRequest.cs",
+              "ToolTip": "C:\\Users\\ADMIN\\Desktop\\PRN222CLASS\\GoVibe\\GoVibe\\Models\\JoinRequest.cs",
+              "RelativeToolTip": "GoVibe\\Models\\JoinRequest.cs",
+              "ViewState": "AgIAABwAAAAAAAAAAAAQwB0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-26T08:23:01.455Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\Desktop\\PRN222CLASS\\GoVibe\\GoVibe\\Models\\User.cs",
+              "RelativeDocumentMoniker": "GoVibe\\Models\\User.cs",
+              "ToolTip": "C:\\Users\\ADMIN\\Desktop\\PRN222CLASS\\GoVibe\\GoVibe\\Models\\User.cs",
+              "RelativeToolTip": "GoVibe\\Models\\User.cs",
+              "ViewState": "AgIAACsAAAAAAAAAAAAcwDkAAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-26T08:21:58.638Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "TripsController.cs",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\Desktop\\PRN222CLASS\\GoVibe\\GoVibe\\Controllers\\TripsController.cs",
+              "RelativeDocumentMoniker": "GoVibe\\Controllers\\TripsController.cs",
+              "ToolTip": "C:\\Users\\ADMIN\\Desktop\\PRN222CLASS\\GoVibe\\GoVibe\\Controllers\\TripsController.cs",
+              "RelativeToolTip": "GoVibe\\Controllers\\TripsController.cs",
+              "ViewState": "AgIAAFEBAAAAAAAAAAAUwFoBAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-26T08:53:40.908Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "govibe.css",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\Desktop\\PRN222CLASS\\GoVibe\\GoVibe\\wwwroot\\css\\govibe.css",
+              "RelativeDocumentMoniker": "GoVibe\\wwwroot\\css\\govibe.css",
+              "ToolTip": "C:\\Users\\ADMIN\\Desktop\\PRN222CLASS\\GoVibe\\GoVibe\\wwwroot\\css\\govibe.css",
+              "RelativeToolTip": "GoVibe\\wwwroot\\css\\govibe.css",
+              "ViewState": "AgIAAA8AAAAAAAAAAIBZwCIAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2026-05-28T19:34:45.242Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "MyTripsViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\Desktop\\PRN222CLASS\\GoVibe\\GoVibe\\ViewModels\\MyTripsViewModel.cs",
+              "RelativeDocumentMoniker": "GoVibe\\ViewModels\\MyTripsViewModel.cs",
+              "ToolTip": "C:\\Users\\ADMIN\\Desktop\\PRN222CLASS\\GoVibe\\GoVibe\\ViewModels\\MyTripsViewModel.cs",
+              "RelativeToolTip": "GoVibe\\ViewModels\\MyTripsViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-28T20:02:05.412Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "TripsIndexViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\Desktop\\PRN222CLASS\\GoVibe\\GoVibe\\ViewModels\\TripsIndexViewModel.cs",
+              "RelativeDocumentMoniker": "GoVibe\\ViewModels\\TripsIndexViewModel.cs",
+              "ToolTip": "C:\\Users\\ADMIN\\Desktop\\PRN222CLASS\\GoVibe\\GoVibe\\ViewModels\\TripsIndexViewModel.cs",
+              "RelativeToolTip": "GoVibe\\ViewModels\\TripsIndexViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-26T08:54:05.848Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\Desktop\\PRN222CLASS\\GoVibe\\GoVibe\\Views\\Trips\\Index.cshtml",
+              "RelativeDocumentMoniker": "GoVibe\\Views\\Trips\\Index.cshtml",
+              "ToolTip": "C:\\Users\\ADMIN\\Desktop\\PRN222CLASS\\GoVibe\\GoVibe\\Views\\Trips\\Index.cshtml",
+              "RelativeToolTip": "GoVibe\\Views\\Trips\\Index.cshtml",
+              "ViewState": "AgIAADYAAAAAAAAAAAAmwEgAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-26T08:55:02.102Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "TripDetailViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\Desktop\\PRN222CLASS\\GoVibe\\GoVibe\\ViewModels\\TripDetailViewModel.cs",
+              "RelativeDocumentMoniker": "GoVibe\\ViewModels\\TripDetailViewModel.cs",
+              "ToolTip": "C:\\Users\\ADMIN\\Desktop\\PRN222CLASS\\GoVibe\\GoVibe\\ViewModels\\TripDetailViewModel.cs",
+              "RelativeToolTip": "GoVibe\\ViewModels\\TripDetailViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-26T08:54:28.392Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\Desktop\\PRN222CLASS\\GoVibe\\GoVibe\\Views\\Report\\Create.cshtml",
+              "RelativeDocumentMoniker": "GoVibe\\Views\\Report\\Create.cshtml",
+              "ToolTip": "C:\\Users\\ADMIN\\Desktop\\PRN222CLASS\\GoVibe\\GoVibe\\Views\\Report\\Create.cshtml",
+              "RelativeToolTip": "GoVibe\\Views\\Report\\Create.cshtml",
+              "ViewState": "AgIAAEkAAAAAAAAAAIBZwFoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-27T14:08:04.82Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "MyTrips.cshtml",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\Desktop\\PRN222CLASS\\GoVibe\\GoVibe\\Views\\Trips\\MyTrips.cshtml",
+              "RelativeDocumentMoniker": "GoVibe\\Views\\Trips\\MyTrips.cshtml",
+              "ToolTip": "C:\\Users\\ADMIN\\Desktop\\PRN222CLASS\\GoVibe\\GoVibe\\Views\\Trips\\MyTrips.cshtml",
+              "RelativeToolTip": "GoVibe\\Views\\Trips\\MyTrips.cshtml",
+              "ViewState": "AgIAAKsAAAAAAAAAAAAUwLgAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-28T20:02:27.572Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "MyReports.cshtml",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\Desktop\\PRN222CLASS\\GoVibe\\GoVibe\\Views\\Report\\MyReports.cshtml",
+              "RelativeDocumentMoniker": "GoVibe\\Views\\Report\\MyReports.cshtml",
+              "ToolTip": "C:\\Users\\ADMIN\\Desktop\\PRN222CLASS\\GoVibe\\GoVibe\\Views\\Report\\MyReports.cshtml",
+              "RelativeToolTip": "GoVibe\\Views\\Report\\MyReports.cshtml",
+              "ViewState": "AgIAABQAAAAAAAAAAIBZwCsAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-27T14:08:37.47Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "_StarInput.cshtml",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\Desktop\\PRN222CLASS\\GoVibe\\GoVibe\\Views\\Shared\\_StarInput.cshtml",
+              "RelativeDocumentMoniker": "GoVibe\\Views\\Shared\\_StarInput.cshtml",
+              "ToolTip": "C:\\Users\\ADMIN\\Desktop\\PRN222CLASS\\GoVibe\\GoVibe\\Views\\Shared\\_StarInput.cshtml",
+              "RelativeToolTip": "GoVibe\\Views\\Shared\\_StarInput.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-28T19:44:59.19Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "EditTrip.cshtml",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\Desktop\\PRN222CLASS\\GoVibe\\GoVibe\\Views\\Admin\\EditTrip.cshtml",
+              "RelativeDocumentMoniker": "GoVibe\\Views\\Admin\\EditTrip.cshtml",
+              "ToolTip": "C:\\Users\\ADMIN\\Desktop\\PRN222CLASS\\GoVibe\\GoVibe\\Views\\Admin\\EditTrip.cshtml",
+              "RelativeToolTip": "GoVibe\\Views\\Admin\\EditTrip.cshtml",
+              "ViewState": "AgIAAGwAAAAAAAAAAAAUwIkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-26T09:05:07.321Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "Requests.cshtml",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\Desktop\\PRN222CLASS\\GoVibe\\GoVibe\\Views\\Admin\\Requests.cshtml",
+              "RelativeDocumentMoniker": "GoVibe\\Views\\Admin\\Requests.cshtml",
+              "ToolTip": "C:\\Users\\ADMIN\\Desktop\\PRN222CLASS\\GoVibe\\GoVibe\\Views\\Admin\\Requests.cshtml",
+              "RelativeToolTip": "GoVibe\\Views\\Admin\\Requests.cshtml",
+              "ViewState": "AgIAAIwAAAAAAAAAAAAgwJYAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-28T19:22:55.119Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "ReportViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\Desktop\\PRN222CLASS\\GoVibe\\GoVibe\\ViewModels\\ReportViewModel.cs",
+              "RelativeDocumentMoniker": "GoVibe\\ViewModels\\ReportViewModel.cs",
+              "ToolTip": "C:\\Users\\ADMIN\\Desktop\\PRN222CLASS\\GoVibe\\GoVibe\\ViewModels\\ReportViewModel.cs",
+              "RelativeToolTip": "GoVibe\\ViewModels\\ReportViewModel.cs",
+              "ViewState": "AgIAACUAAAAAAAAAAIBZwCsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-27T14:07:06.863Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "ReportController.cs",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\Desktop\\PRN222CLASS\\GoVibe\\GoVibe\\Controllers\\ReportController.cs",
+              "RelativeDocumentMoniker": "GoVibe\\Controllers\\ReportController.cs",
+              "ToolTip": "C:\\Users\\ADMIN\\Desktop\\PRN222CLASS\\GoVibe\\GoVibe\\Controllers\\ReportController.cs",
+              "RelativeToolTip": "GoVibe\\Controllers\\ReportController.cs",
+              "ViewState": "AgIAAHgAAAAAAAAAAIBZwH4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-27T14:06:39.277Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 48,
+              "Title": "Reports.cshtml",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\Desktop\\PRN222CLASS\\GoVibe\\GoVibe\\Views\\Admin\\Reports.cshtml",
+              "RelativeDocumentMoniker": "GoVibe\\Views\\Admin\\Reports.cshtml",
+              "ToolTip": "C:\\Users\\ADMIN\\Desktop\\PRN222CLASS\\GoVibe\\GoVibe\\Views\\Admin\\Reports.cshtml",
+              "RelativeToolTip": "GoVibe\\Views\\Admin\\Reports.cshtml",
+              "ViewState": "AgIAADQAAAAAAAAAAAAQwD8AAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-26T09:06:05.868Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "FeedbackController.cs",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\Desktop\\PRN222CLASS\\GoVibe\\GoVibe\\Controllers\\FeedbackController.cs",
+              "RelativeDocumentMoniker": "GoVibe\\Controllers\\FeedbackController.cs",
+              "ToolTip": "C:\\Users\\ADMIN\\Desktop\\PRN222CLASS\\GoVibe\\GoVibe\\Controllers\\FeedbackController.cs",
+              "RelativeToolTip": "GoVibe\\Controllers\\FeedbackController.cs",
+              "ViewState": "AgIAAGMAAAAAAAAAAAAhwGQAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-26T09:12:42.301Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "FeedbackViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\Desktop\\PRN222CLASS\\GoVibe\\GoVibe\\ViewModels\\FeedbackViewModel.cs",
+              "RelativeDocumentMoniker": "GoVibe\\ViewModels\\FeedbackViewModel.cs",
+              "ToolTip": "C:\\Users\\ADMIN\\Desktop\\PRN222CLASS\\GoVibe\\GoVibe\\ViewModels\\FeedbackViewModel.cs",
+              "RelativeToolTip": "GoVibe\\ViewModels\\FeedbackViewModel.cs",
+              "ViewState": "AgIAADIAAAAAAAAAAAAQwEwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-26T09:13:19.071Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "AdminDashboardViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\Desktop\\PRN222CLASS\\GoVibe\\GoVibe\\ViewModels\\AdminDashboardViewModel.cs",
+              "RelativeDocumentMoniker": "GoVibe\\ViewModels\\AdminDashboardViewModel.cs",
+              "ToolTip": "C:\\Users\\ADMIN\\Desktop\\PRN222CLASS\\GoVibe\\GoVibe\\ViewModels\\AdminDashboardViewModel.cs",
+              "RelativeToolTip": "GoVibe\\ViewModels\\AdminDashboardViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-26T09:02:49.551Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 47,
+              "Title": "LoginViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\Desktop\\PRN222CLASS\\GoVibe\\GoVibe\\ViewModels\\LoginViewModel.cs",
+              "RelativeDocumentMoniker": "GoVibe\\ViewModels\\LoginViewModel.cs",
+              "ToolTip": "C:\\Users\\ADMIN\\Desktop\\PRN222CLASS\\GoVibe\\GoVibe\\ViewModels\\LoginViewModel.cs",
+              "RelativeToolTip": "GoVibe\\ViewModels\\LoginViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-26T08:36:48.11Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 49,
+              "Title": "Users.cshtml",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\Desktop\\PRN222CLASS\\GoVibe\\GoVibe\\Views\\Admin\\Users.cshtml",
+              "RelativeDocumentMoniker": "GoVibe\\Views\\Admin\\Users.cshtml",
+              "ToolTip": "C:\\Users\\ADMIN\\Desktop\\PRN222CLASS\\GoVibe\\GoVibe\\Views\\Admin\\Users.cshtml",
+              "RelativeToolTip": "GoVibe\\Views\\Admin\\Users.cshtml",
+              "ViewState": "AgIAACUAAAAAAAAAAAAQwDkAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-26T09:05:46.586Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 50,
+              "Title": "CreateTrip.cshtml",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\Desktop\\PRN222CLASS\\GoVibe\\GoVibe\\Views\\Admin\\CreateTrip.cshtml",
+              "RelativeDocumentMoniker": "GoVibe\\Views\\Admin\\CreateTrip.cshtml",
+              "ToolTip": "C:\\Users\\ADMIN\\Desktop\\PRN222CLASS\\GoVibe\\GoVibe\\Views\\Admin\\CreateTrip.cshtml",
+              "RelativeToolTip": "GoVibe\\Views\\Admin\\CreateTrip.cshtml",
+              "ViewState": "AgIAAHMAAAAAAAAAAAAlwCcAAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-26T09:04:46.206Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 51,
+              "Title": "TripFormViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\Desktop\\PRN222CLASS\\GoVibe\\GoVibe\\ViewModels\\TripFormViewModel.cs",
+              "RelativeDocumentMoniker": "GoVibe\\ViewModels\\TripFormViewModel.cs",
+              "ToolTip": "C:\\Users\\ADMIN\\Desktop\\PRN222CLASS\\GoVibe\\GoVibe\\ViewModels\\TripFormViewModel.cs",
+              "RelativeToolTip": "GoVibe\\ViewModels\\TripFormViewModel.cs",
+              "ViewState": "AgIAADAAAAAAAAAAAAAQwEQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-26T09:10:17.003Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 53,
+              "Title": "EditProfile.cshtml",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\Desktop\\PRN222CLASS\\GoVibe\\GoVibe\\Views\\VibeProfile\\EditProfile.cshtml",
+              "RelativeDocumentMoniker": "GoVibe\\Views\\VibeProfile\\EditProfile.cshtml",
+              "ToolTip": "C:\\Users\\ADMIN\\Desktop\\PRN222CLASS\\GoVibe\\GoVibe\\Views\\VibeProfile\\EditProfile.cshtml",
+              "RelativeToolTip": "GoVibe\\Views\\VibeProfile\\EditProfile.cshtml",
+              "ViewState": "AgIAAAsAAAAAAAAAAIBZwBsAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-26T08:46:06.727Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 52,
+              "Title": "CreateProfile.cshtml",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\Desktop\\PRN222CLASS\\GoVibe\\GoVibe\\Views\\VibeProfile\\CreateProfile.cshtml",
+              "RelativeDocumentMoniker": "GoVibe\\Views\\VibeProfile\\CreateProfile.cshtml",
+              "ToolTip": "C:\\Users\\ADMIN\\Desktop\\PRN222CLASS\\GoVibe\\GoVibe\\Views\\VibeProfile\\CreateProfile.cshtml",
+              "RelativeToolTip": "GoVibe\\Views\\VibeProfile\\CreateProfile.cshtml",
+              "ViewState": "AgIAABAAAAAAAAAAAAAQwCAAAAA8AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-26T08:45:34.534Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 54,
+              "Title": "VibeProfileViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\Desktop\\PRN222CLASS\\GoVibe\\GoVibe\\ViewModels\\VibeProfileViewModel.cs",
+              "RelativeDocumentMoniker": "GoVibe\\ViewModels\\VibeProfileViewModel.cs",
+              "ToolTip": "C:\\Users\\ADMIN\\Desktop\\PRN222CLASS\\GoVibe\\GoVibe\\ViewModels\\VibeProfileViewModel.cs",
+              "RelativeToolTip": "GoVibe\\ViewModels\\VibeProfileViewModel.cs",
+              "ViewState": "AgIAABwAAAAAAAAAAAAwwCYAAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-26T08:45:01.793Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 55,
+              "Title": "VibeProfileController.cs",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\Desktop\\PRN222CLASS\\GoVibe\\GoVibe\\Controllers\\VibeProfileController.cs",
+              "RelativeDocumentMoniker": "GoVibe\\Controllers\\VibeProfileController.cs",
+              "ToolTip": "C:\\Users\\ADMIN\\Desktop\\PRN222CLASS\\GoVibe\\GoVibe\\Controllers\\VibeProfileController.cs",
+              "RelativeToolTip": "GoVibe\\Controllers\\VibeProfileController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAG8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-26T08:44:32.479Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 57,
+              "Title": "Login.cshtml",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\Desktop\\PRN222CLASS\\GoVibe\\GoVibe\\Views\\Account\\Login.cshtml",
+              "RelativeDocumentMoniker": "GoVibe\\Views\\Account\\Login.cshtml",
+              "ToolTip": "C:\\Users\\ADMIN\\Desktop\\PRN222CLASS\\GoVibe\\GoVibe\\Views\\Account\\Login.cshtml",
+              "RelativeToolTip": "GoVibe\\Views\\Account\\Login.cshtml",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAiwCsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-26T08:37:54.447Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 58,
+              "Title": "Register.cshtml",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\Desktop\\PRN222CLASS\\GoVibe\\GoVibe\\Views\\Account\\Register.cshtml",
+              "RelativeDocumentMoniker": "GoVibe\\Views\\Account\\Register.cshtml",
+              "ToolTip": "C:\\Users\\ADMIN\\Desktop\\PRN222CLASS\\GoVibe\\GoVibe\\Views\\Account\\Register.cshtml",
+              "RelativeToolTip": "GoVibe\\Views\\Account\\Register.cshtml",
+              "ViewState": "AgIAACsAAAAAAAAAAAAiwE8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-26T08:37:30.01Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 59,
+              "Title": "RegisterViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\Desktop\\PRN222CLASS\\GoVibe\\GoVibe\\ViewModels\\RegisterViewModel.cs",
+              "RelativeDocumentMoniker": "GoVibe\\ViewModels\\RegisterViewModel.cs",
+              "ToolTip": "C:\\Users\\ADMIN\\Desktop\\PRN222CLASS\\GoVibe\\GoVibe\\ViewModels\\RegisterViewModel.cs",
+              "RelativeToolTip": "GoVibe\\ViewModels\\RegisterViewModel.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAiwC0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-26T08:36:29.062Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 56,
+              "Title": "AccessDenied.cshtml",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\Desktop\\PRN222CLASS\\GoVibe\\GoVibe\\Views\\Account\\AccessDenied.cshtml",
+              "RelativeDocumentMoniker": "GoVibe\\Views\\Account\\AccessDenied.cshtml",
+              "ToolTip": "C:\\Users\\ADMIN\\Desktop\\PRN222CLASS\\GoVibe\\GoVibe\\Views\\Account\\AccessDenied.cshtml",
+              "RelativeToolTip": "GoVibe\\Views\\Account\\AccessDenied.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-26T08:38:13.875Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 63,
+              "Title": "Report.cs",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\Desktop\\PRN222CLASS\\GoVibe\\GoVibe\\Models\\Report.cs",
+              "RelativeDocumentMoniker": "GoVibe\\Models\\Report.cs",
+              "ToolTip": "C:\\Users\\ADMIN\\Desktop\\PRN222CLASS\\GoVibe\\GoVibe\\Models\\Report.cs",
+              "RelativeToolTip": "GoVibe\\Models\\Report.cs",
+              "ViewState": "AgIAAB8AAAAAAAAAAAAswCQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-26T08:23:58.205Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 64,
+              "Title": "Feedback.cs",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\Desktop\\PRN222CLASS\\GoVibe\\GoVibe\\Models\\Feedback.cs",
+              "RelativeDocumentMoniker": "GoVibe\\Models\\Feedback.cs",
+              "ToolTip": "C:\\Users\\ADMIN\\Desktop\\PRN222CLASS\\GoVibe\\GoVibe\\Models\\Feedback.cs",
+              "RelativeToolTip": "GoVibe\\Models\\Feedback.cs",
+              "ViewState": "AgIAABoAAAAAAAAAAAA/wCYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-26T08:23:40.027Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 61,
+              "Title": "TripMember.cs",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\Desktop\\PRN222CLASS\\GoVibe\\GoVibe\\Models\\TripMember.cs",
+              "RelativeDocumentMoniker": "GoVibe\\Models\\TripMember.cs",
+              "ToolTip": "C:\\Users\\ADMIN\\Desktop\\PRN222CLASS\\GoVibe\\GoVibe\\Models\\TripMember.cs",
+              "RelativeToolTip": "GoVibe\\Models\\TripMember.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAgwBgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-26T08:23:20.71Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 60,
+              "Title": "VibeProfile.cs",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\Desktop\\PRN222CLASS\\GoVibe\\GoVibe\\Models\\VibeProfile.cs",
+              "RelativeDocumentMoniker": "GoVibe\\Models\\VibeProfile.cs",
+              "ToolTip": "C:\\Users\\ADMIN\\Desktop\\PRN222CLASS\\GoVibe\\GoVibe\\Models\\VibeProfile.cs",
+              "RelativeToolTip": "GoVibe\\Models\\VibeProfile.cs",
+              "ViewState": "AgIAAC0AAAAAAAAAAAAuwDAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-26T08:22:22.294Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 62,
+              "Title": "Trip.cs",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\Desktop\\PRN222CLASS\\GoVibe\\GoVibe\\Models\\Trip.cs",
+              "RelativeDocumentMoniker": "GoVibe\\Models\\Trip.cs",
+              "ToolTip": "C:\\Users\\ADMIN\\Desktop\\PRN222CLASS\\GoVibe\\GoVibe\\Models\\Trip.cs",
+              "RelativeToolTip": "GoVibe\\Models\\Trip.cs",
+              "ViewState": "AgIAADsAAAAAAAAAAAA3wEIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-26T08:21:21.525Z"
+            }
+          ]
+        },
+        {
+          "DockedWidth": 240,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{5b6781c0-e99d-11d0-9954-00a0c91bc8e5}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:142:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:13:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:12:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:132:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:134:0:{e8034f19-ab72-4f06-83fd-f6832b41aa63}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:37:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:56:0:{e8034f19-ab72-4f06-83fd-f6832b41aa63}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:53:0:{e8034f19-ab72-4f06-83fd-f6832b41aa63}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:31:0:{e8034f19-ab72-4f06-83fd-f6832b41aa63}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:32:0:{e8034f19-ab72-4f06-83fd-f6832b41aa63}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:33:0:{e8034f19-ab72-4f06-83fd-f6832b41aa63}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:35:0:{e8034f19-ab72-4f06-83fd-f6832b41aa63}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:36:0:{e8034f19-ab72-4f06-83fd-f6832b41aa63}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:42:0:{e8034f19-ab72-4f06-83fd-f6832b41aa63}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:26:0:{e8034f19-ab72-4f06-83fd-f6832b41aa63}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:25:0:{e8034f19-ab72-4f06-83fd-f6832b41aa63}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:38:0:{e8034f19-ab72-4f06-83fd-f6832b41aa63}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:39:0:{e8034f19-ab72-4f06-83fd-f6832b41aa63}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:40:0:{e8034f19-ab72-4f06-83fd-f6832b41aa63}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:24:0:{e8034f19-ab72-4f06-83fd-f6832b41aa63}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:28:0:{e8034f19-ab72-4f06-83fd-f6832b41aa63}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:21:0:{e8034f19-ab72-4f06-83fd-f6832b41aa63}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:22:0:{e8034f19-ab72-4f06-83fd-f6832b41aa63}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{004be353-6879-467c-9d1e-9ac23cdf6d49}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:139:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:140:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:141:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:143:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:145:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            }
+          ]
+        },
+        {
+          "DockedWidth": 1304,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:133:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:37:0:{e8034f19-ab72-4f06-83fd-f6832b41aa63}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:39:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{a80febb4-e7e0-4147-b476-21aaf2453969}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

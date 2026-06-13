@@ -1,0 +1,137 @@
+﻿@model GoVibe.ViewModels.AdminDashboardViewModel
+@{
+    ViewData["Title"] = "Admin Dashboard";
+}
+
+<div class="container-fluid mt-4">
+
+    <h2 class="mb-4">Admin Dashboard</h2>
+
+    @if (TempData["Success"] != null)
+    {
+        <div class="alert alert-success">@TempData["Success"]</div>
+    }
+
+    @* Thống kê *@
+    <div class="row g-3 mb-5">
+        <div class="col-6 col-md-3">
+            <div class="card text-center border-primary">
+                <div class="card-body">
+                    <h3 class="text-primary">@Model.TotalUsers</h3>
+                    <p class="mb-0 text-muted">Người dùng</p>
+                </div>
+            </div>
+        </div>
+        <div class="col-6 col-md-3">
+            <div class="card text-center border-success">
+                <div class="card-body">
+                    <h3 class="text-success">@Model.OpenTrips</h3>
+                    <p class="mb-0 text-muted">Chuyến đang mở</p>
+                </div>
+            </div>
+        </div>
+        <div class="col-6 col-md-3">
+            <div class="card text-center border-warning">
+                <div class="card-body">
+                    <h3 class="text-warning">@Model.PendingRequests</h3>
+                    <p class="mb-0 text-muted">Yêu cầu chờ duyệt</p>
+                </div>
+            </div>
+        </div>
+        <div class="col-6 col-md-3">
+            <div class="card text-center border-danger">
+                <div class="card-body">
+                    <h3 class="text-danger">@Model.PendingReports</h3>
+                    <p class="mb-0 text-muted">Report chờ xử lý</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="row g-4">
+
+        @* Chuyến đi gần đây *@
+        <div class="col-md-6">
+            <div class="card shadow-sm">
+                <div class="card-header d-flex justify-content-between align-items-center">
+                    <span>Chuyến đi gần đây</span>
+                    <a asp-action="CreateTrip" class="btn btn-primary btn-sm">+ Tạo mới</a>
+                </div>
+                <ul class="list-group list-group-flush">
+                    @foreach (var trip in Model.RecentTrips)
+                    {
+                        <li class="list-group-item d-flex justify-content-between align-items-center">
+                            <div>
+                                <strong>@trip.Title</strong>
+                                <span class="text-muted small d-block">@trip.Vibe · @trip.City</span>
+                            </div>
+                            <span class="badge @(trip.Status == "Open" ? "bg-success" :
+                                                                                    trip.Status == "Full" ? "bg-warning text-dark" : "bg-secondary")">
+                            @trip.Status
+                        </span>
+                    </li>
+                                        }
+                </ul>
+                <div class="card-footer">
+                    <a asp-action="Trips" class="text-decoration-none small">Xem tất cả →</a>
+                </div>
+            </div>
+        </div>
+
+        @* Yêu cầu đang chờ *@
+        <div class="col-md-6">
+            <div class="card shadow-sm">
+                <div class="card-header d-flex justify-content-between align-items-center">
+                    <span>Yêu cầu chờ duyệt</span>
+                    <a asp-action="Requests" class="btn btn-warning btn-sm">Xem tất cả</a>
+                </div>
+                <ul class="list-group list-group-flush">
+                    @foreach (var req in Model.RecentRequests)
+                    {
+                        <li class="list-group-item d-flex justify-content-between align-items-center">
+                            <div>
+                                <strong>@req.User?.Nickname</strong>
+                                <span class="text-muted small d-block">→ @req.Trip?.Title</span>
+                            </div>
+                            <a asp-action="Requests" class="btn btn-outline-warning btn-sm">Duyệt</a>
+                        </li>
+                    }
+                    @if (!Model.RecentRequests.Any())
+                    {
+                        <li class="list-group-item text-muted text-center">Không có yêu cầu nào</li>
+                    }
+                </ul>
+            </div>
+        </div>
+
+    </div>
+
+    @* Menu điều hướng *@
+    <div class="row g-3 mt-4">
+        <div class="col-6 col-md-3">
+            <a asp-action="Trips" class="btn btn-outline-primary w-100 py-3">🗺 Quản lý Trips</a>
+        </div>
+        <div class="col-6 col-md-3">
+            <a asp-action="Requests" class="btn btn-outline-warning w-100 py-3">📋 Duyệt Requests</a>
+        </div>
+        <div class="col-6 col-md-3">
+            <a asp-action="Users" class="btn btn-outline-secondary w-100 py-3">👥 Quản lý Users</a>
+        </div>
+        <div class="col-6 col-md-3">
+            <a asp-action="Reports" class="btn btn-outline-danger w-100 py-3">🚨 Xử lý Reports</a>
+        </div>
+        <div class="col-6 col-md-3">
+            <a asp-action="MessageSettings"
+               class="btn btn-outline-primary w-100 py-3">
+                💬 Cài đặt tin nhắn
+            </a>
+        </div>
+        <div class="col-6 col-md-3">
+            <a asp-action="ExportExcel"
+               class="btn btn-outline-success w-100 py-3">
+                📊 Export Excel
+            </a>
+        </div>
+    </div>
+
+</div>
